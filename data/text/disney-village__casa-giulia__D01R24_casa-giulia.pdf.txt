@@ -1,0 +1,337 @@
+p1: ANTIPASTI
+p1: TO SHARE
+p1: BRESAOLA CARPACCIO 10 50
+p1: parmesan, arugula, olive oil
+p1: PLANCHE DELLA CASA 19 50
+p1: PLATTER OF GRILLED VEGETABLES 12 00
+p1: coppa, spianata, Bologna mortadella, herb-seasoned ham, focaccia
+p1: artichokes, sun-dried tomatoes, grilled zucchini and bell peppers,
+p1: Taggiasche olives PLANCHE GIULIA GIGANTE 24 50
+p1: coppa, spianata, Bologna mortadella, fontina, taleggio,
+p1: ROSEMARY MOZZARELLA CROQUETTES 13 00
+p1: V
+p1: smoked stracciatella, focaccia
+p1: scamorza cream
+p1: 50
+p1: CRISPY PRAWNS WITH BASIL 13
+p1: pesto rosso mayonnaise
+p1: BURRATA BAR
+p1: 12 50
+p1: V BURRATA FROM PUGLIA (100g)
+p1: sun-dried tomatoes, olive oil
+p1: V BURRATA TRIO 26 00
+p1: summer truffle burrata*, smoked burrata, plain burrata
+p1: PIZZAS
+p1: MARGHERITA 18 00
+p1: V
+p1: tomato-basil sauce, fior di latte mozzarella, basil
+p1: 19 50
+p1: V ORTOLANA
+p1: tomato-basil sauce, fior di latte mozzarella, mushrooms,
+p1: sun-dried tomatoes, Roman-style artichokes, olives
+p1: REGINA 20 00
+p1: tomato-basil sauce, fior di latte mozzarella,
+p1: herb-seasoned ham, mushrooms
+p1: 4 CHEESE 18 50
+p1: PASTAS
+p1: crème fraîche, mozzarella fior di latte, gorgonzola,
+p1: taleggio, parmesan
+p1: LINGUINE WITH PESTO & SMOKED STRACCIATELLA 21 50
+p1: 2 1 0 0
+p1: P IS T A C H IO M OR T A D E L L A F R O M B O L OG N A
+p1: LINGUINE WITH BOLOGNESE SAUCE 22 50
+p1: crème fraîche , fi o r d i la tt e m o z z a re l la , p is t ac h io m o rt a d e l l a f rom Bologna,
+p1: stracciatella, pistachios
+p1: RIGATONI WITH 4 CHEESES 23 00
+p1: parmesan, Gorgonzola, mozzarella fior di latte, scamorza
+p1: V TARTUFO 21 50
+p1: crème fraîche, summer truffle mushroom cream*, PUMPKIN RAVIOLI 24 00
+p1: V
+p1: fior di latte mozzarella, burrata scamorza cream, roasted butternut squash, pumpkin seeds
+p1: MEATS & FISH
+p1: 23 50
+p1: BEEF & VEAL MEATBALLS
+p1: tomato-basil sauce, buffalo mozzarella, parmesan fries
+p1: ESCALOPE MILANESE 26 50
+p1: breaded veal cutlet, linguine with tomato-basil sauce
+p1: BEEF SKIRT STEAK WITH GORGONZOLA 29 00
+p1: parmesan fries
+p1: ROASTED SCOTTISH SALMON STEAK 26 00
+p1: lemon cream, sun-dried tomatoes, baby spinach, artichokes
+p1: SALADS
+p1: ORZO PASTA 19 50
+p1: orzo, Roman-style artichokes, butternut squash, sun-dried tomatoes,
+p1: Taggiasche olives, lemon and herb vinaigrette
+p1: 00
+p1: CASA GIULIA 22
+p1: crispy chicken strips, sun-dried tomatoes, hard-boiled egg,
+p1: focaccia croutons, parmesan, romaine lettuce, Caesar dressing
+p1: DESSERTS & ICE CREAMS
+p1: LIME PANNA COTTA, mango-passion fruit coulis 9 50
+p1: WARM CHOCOLATE FONDANT, Sicilian pistachio ice cream 10 50
+p1: 11 00
+p1: NONNA’S TIRAMISÙ
+p1: 11 50
+p1: BABANETTONE
+p1: rum baba-style panettone, mascarpone whipped cream
+p1: GIANT PROFITEROLE 13 00
+p1: chocolate sauce, crispy choux pastry, Madagascar vanilla ice cream, nocciolata
+p1: ICE CREAM FLAVORS 8 50 10 50
+p1: (2 scoops) (3 scoops)
+p1: espresso • Madagascar vanilla • Sicilian pistachio •
+p1: gianduja chocolate • mascarpone • Sicilian lemon • Alphonso mango
+p1: TIRAMISÙ CUP 11 00
+p1: espresso coffee ice cream, savoiardi cookies, cocoa, mascarpone cream
+p1: LIMONCELLO CUP 11 00
+p1: Sicilian lemon sorbet, mascarpone ice cream, amaretti
+p1: *Burrata with a truffle aroma, Tuber aestivum. PGI: Protected Geographical Indication. V Vegetarian - Vegan. All our eggs are free-range, subject to market availability.
+p2: APERITIFS
+p2: AMERICANO DI GIULIA 9 50 COCKTAILS
+p2: 14cl
+p2: Dolin Rosso Vermouth, Dolin Bitters, Perrier, fresh orange
+p2: CREATIONS DELLA CASA
+p2: MILANO-TORINO 9 50
+p2: 6cl
+p2: MAMMA MIA 13 00
+p2: Cinzano Rosso vermouth, Campari, orange zest 10cl
+p2: GARIBALDI 9 50 Mamma Mia Limoncello, Belvedere vodka, vanilla syrup, fresh lemon juice,
+p2: 15cl
+p2: pineapple juice
+p2: Campari, fresh orange juice, fresh orange
+p2: 13 00
+p2: BELLINI 9 50 PISTACCHIO 16cl
+p2: 14cl
+p2: Strato pistachio distillate, 3-year-old Havana Club rum, orgeat syrup,
+p2: peach purée*, Riccadonna Prosecco, lemon zest
+p2: fresh lemon juice, pear nectar, Perrier
+p2: MARSALA SUPERIORE - Riserva 10 yo Vito Curatolo Arini 8 50
+p2: 6cl
+p2: TIRAMISÙ 10cl 13 00
+p2: PASTIS 51 • RICARD 2cl 5 50
+p2: Amaretto Roasted Adriatico, Hennessy Very Special cognac, FAIR coffee liqueur,
+p2: IESSI 6cl - Non-Alcoholic Aperitivo 7 90 chocolate syrup, Massaya organic espresso
+p2: VERMOUTH, BITTER, AMARI & APERITIVO
+p2: CLASSICS
+p2: VERMOUTH CINZANO BIANCO • ROSSO 6cl - Turin, Piedmont 7 90
+p2: BASIL SMASH 10cl 12 50
+p2: VERMOUTH DOLIN BIANCO • ROSSO • DRY 6cl - Chambéry, Savoy, France 7 90 Beefeater gin, fresh basil, cane sugar syrup, fresh lemon juice
+p2: 8 50
+p2: BITTER CAMPARI 6cl - Milan, Lombardy AMARETTO SOUR 9cl 12 50
+p2: BITTER DOLIN - Chambéry, Savoy, France 8 50 Amaretto roasted Adriatico, fresh lemon juice, vegan foamer, saline solution
+p2: 6cl
+p2: APERITIVO BIOSTILLA RONDO BIOLOGICO 6cl - Bolzano, Alto Adige 8 90 ESPRESSO MARTINI 13cl 12 50
+p2: FAIR vodka, FAIR coffee liqueur, cane sugar syrup, Massaya organic espresso
+p2: AMARO CYNAR 6cl - Padoue, Veneto 7 90
+p2: 8 90 NEGRONI 9cl 12 50
+p2: AMARO ALLE ERBE DORAGROSSA 6cl - Turin, Piedmont
+p2: Beefeater gin, Campari, Dolin red vermouth, orange zest
+p2: SPRITZ
+p2: APEROL SPRITZ OR CAMPARI SPRITZ 14cl 12 50
+p2: BEERS
+p2: Aperol or Campari, Riccadonna Prosecco, Perrier, fresh orange
+p2: DRAUGHT ITALICUS SPRITZ 14cl 12 50
+p2: 25cl 50cl
+p2: Italicus bergamot liqueur, Riccadonna Prosecco, Perrier,
+p2: PORETTI LUPPOLI 5,5°- Italian beer with floral and citrus notes 5 90 9 90
+p2: fresh lemon, green olive
+p2: 1664 BLONDE 5° 6 50 10 50
+p2: LIMONCELLO SPRITZ 14cl 12 50
+p2: 6 50 10 50
+p2: GRIMBERGEN BLONDE 6,7° Mamma Mia Limoncello, Riccadonna Prosecco, Perrier,
+p2: BROOKLYN BODEGA RUN IPA 6,7° 7 00 11 00
+p2: fresh lemon, rosemary
+p2: BOTTLED HUGO SPRITZ 12 50
+p2: 33cl 14cl
+p2: PERONI NASTRO AZZURRO 5°- An iconic Italian lager 7 00 FAIR elderflower liqueur, Riccadonna Prosecco, Perrier,
+p2: fresh lemon, fresh mint
+p2: BALADIN IPA 5,5°- An IPA made with 100% Italian ingredients 8 00
+p2: 12 50
+p2: SARTI ROSA SPRITZ 14cl
+p2: PIETRA LIMONCELLA LEMON 6° - A beer with aromas of Corsican lemon 8 00
+p2: Sarti Rosa Aperitivo, Riccadonna Prosecco, Perrier, fresh lime
+p2: ALCOHOL-FREE
+p2: MOCKTAILS
+p2: PERONI NASTRO AZZURRO 0,0% - An iconic Italian lager 7 00
+p2: 10 50
+p2: FREE SPRITZ 14cl - SPRZ, Perrier, fresh orange
+p2: 1664 0,0% 7 00
+p2: NO-GRONI - VRMH, BTTR, JNPR n°1 10 50
+p2: 7cl
+p2: VIRGIN AMARETTO SOUR 10,5cl 10 50
+p2: Amaretto Adriatico 0.0%, fresh lemon juice, vegan foamer, saline solution
+p2: WINES BY THE GLASS & BOTTLE
+p2: FRESH ORGANIC JUICES
+p2: ZENZERO 20cl 9 50
+p2: WHITE WINE 13cl 75cl
+p2: apple, pineapple, passion fruit, lemon, ginger, turmeric
+p2: SICILIA
+p2: VERDE 20cl 9 50
+p2: SICILIA DOC «GRILLO» - Casa Giacondi 7 00
+p2: apple, cucumber, spinach, kale, lemon
+p2: 34 00
+p2: IGT TERRE SICILIANE «CATARRATTO» - Paccamora (organic)
+p2: SICILIA ETNA BIANCO DOC - Tornatore 56 00
+p2: FRIULI
+p2: SPARKLING
+p2: PINOT GRIGIO AQUILEIA DOC - Ca Bolani 9 00 46 00
+p2: 12cl 75cl
+p2: TOSCANA
+p2: PROSECCO DOC
+p2: IGT TOSCANA «BLANC DE NOIRS» - Droppello Alto Tenuta Fertuna 48 00
+p2: 9 00 44 00
+p2: ROCCA DEI FORTI «BRUT»
+p2: UMBRIA
+p2: VILLA SANDI «IL FRESCO» ROSÉ 45 00
+p2: ORVIETO DOC «CLASSICO SUPERIORE» - Castello di Titignano (organic) 32 00
+p2: CHAMPAGNES BRUTS DOP
+p2: CAMPANIA 00 00
+p2: JACQUART «SIGNATURE» WHITE 14 77
+p2: GRECO DI TUFO DOCG «BEL MONTE» - Forno 54 00
+p2: MOËT & CHANDON «BRUT IMPÉRIAL» WHITE 17 00 94 00
+p2: SARDEGNA
+p2: JACQUART «SIGNATURE» ROSÉ 85 00
+p2: VERMENTINO DOC «VILLA SOLAIS» - Cantina di Santadi 8 00 36 00
+p2: MOËT & CHANDON «BRUT IMPÉRIAL» ROSÉ 116 00
+p2: BURGUNDY DOP
+p2: CHABLIS «CUVÉE 1923» - La Chablisienne 60 00
+p2: LOIRE DOP
+p2: HOT DRINKS
+p2: SANCERRE «LA MERCY-DIEU» - Bailly Reverdy 65 00
+p2: ROSÉ WINES MASSAYA ORGANIC COFFEE
+p2: 7 00
+p2: SICILIA DOC «GRILLO» - Casa Giacondi • • 3 90
+p2: ESPRESSO RISTRETTO SOLELA ORGANIC & FAIR-TRADE DECAF
+p2: 9 00 48 00
+p2: IGT TOSCANA «SANGIOVESE» - Tenuta Fertuna 4 90
+p2: FILTER COFFEE
+p2: CÔTES DE PROVENCE AOP «WHISPERING ANGEL» - Château d’Esclans 58 00
+p2: 4 20
+p2: NOISETTE
+p2: RED WINES
+p2: • 6 00
+p2: DOUBLE ESPRESSO CAPPUCCINO
+p2: ABRUZZO
+p2: 7 20
+p2: VALRHONA HOT CHOCOLATE
+p2: MONTEPULCIANO D’ABRUZZO DOC «FONTEVECCHIA» - Di Berardino 7 00 33 00
+p2: 5 20
+p2: VIENNESE COFFEE
+p2: VENETO
+p2: 8 50
+p2: VALPOLICELLA DOC - Bertani 8 00 36 00 VIENNESE HOT CHOCOLATE
+p2: 6 50
+p2: PIEMONTE MOCHACCINO
+p2: 6 00
+p2: BARBERA D’ASTI SUPERIORE DOCG «LA VIGNA VECCHIA» - Cossetti 42 00 LATTE MACCHIATO
+p2: 50 00 FLAVOURED: VANILLA, CARAMEL +0,90
+p2: LANGHE NEBBIOLO DOC - Luigi Giordano
+p2: • 6 90
+p2: BARBARESCO DOCG «CAVANNA» - Luigi Giordano 65 00 CHAI LATTE CEREMONIAL MATCHA LATTE
+p2: 9 50
+p2: BAROLO DOCG «COMUNE DE LA MORRA» - Marcarini 75 00 AMORE DI CAFFÈ, Amaretto Bianco Adriatico, chocolate syrup,
+p2: Massaya organic espresso, whipped cream
+p2: TOSCANA
+p2: 10 00 38 00 CAFFÈ CORRETTO, a strong espresso enhanced with Italian grappa 7 20
+p2: CHIANTI DOCG «FAMALGALLO» - San Fabiano Calcinaia (organic)
+p2: (Poli Bassano 24 Carati), served short in the style of Italian cafés
+p2: IGT TOSCANA «PACTIO» - Tenuta Fertuna 42 00
+p2: ANGELINA ORGANIC TEAS & HERBAL TEAS: 6 00
+p2: ROSSO DI MONTALCINO DOC - Col D’Orcia (organic) 55 00
+p2: BRUNELLO DI MONTALCINO DOCG - Col D’Orcia (organic) 75 00 BLACK TEAS Earl Grey, Darjeeling, Breakfast, Angelina blend, Mont-Blanc tea
+p2: PUGLIA GREEN TEAS Sencha, Jasmine, Mint
+p2: IGT PUGLIA - Duetto 32 00
+p2: HERBAL TEAS Linden and mint, Verbena, Red rooibos with vanilla
+p2: IGT SALENTO «PRIMITIVO» - Terramè 36 00
+p2: SYRUP ADD-ONS - VANILLA, CARAMEL 0 90
+p2: CAMPANIA
+p2: 38 00 All of our hot beverages can be made with Oatly oat milk upon request at no extra charge.
+p2: LACRYMA CHRISTI DEL VESUVIO DOC «NUANCE» - Forno
+p2: SICILIA
+p2: SICILIA DOP NERO D’AVOLA «SYRAH» - Feudo Luparello (organic) 42 00
+p2: FRESH DRINKS
+p2: FRUIT JUICES & NECTARS COCA-COLA • COCA-COLA ZERO SUGAR 33cl 6 20
+p2: FANTA • SPRITE • OASIS TROPICAL • ORANGINA 25cl 6 20
+p2: 5 90
+p2: FRESHLY SQUEEZED JUICE 20cl - orange or grapefruit
+p2: PERRIER 33cl 6 20
+p2: DI FRUTTA ORGANIC JUICES & NECTARS 6 90
+p2: 20cl
+p2: peach, apricot, apple, pear, or tomato FUZE TEA PEACH • LIME-MINT 25cl 6 20
+p2: LIMONADE POLARA 27,5cl 6 20
+p2: Gassosa plain, mandarino verde, arancia rossa, limonata
+p2: LEMON ICED TEA POLARA LEMONADE 27,5cl 6 20
+p2: MINERAL WATERS
+p2: 25cl 50cl 1L ORGANIC KOMBUCHA KYO 33cl - lemon-ginger or peach-elderflower 7 90
+p2: VITTEL 4 50 5 90 8 00 PREMIUM TONIC WATER FEVER-TREE 20cl 6 20
+p2: S.PELLEGRINO 5 90 8 00 PREMIUM GINGER BEER FEVER-TREE 20cl 6 20
+p2: *Made from concentrate. IGT: Indicazione Geografica Tipica. AOP: Appellation d’Origine Protégée. Prices in euros, service included. Please note that you may request drinking water from us free of charge. 11/26
+p3: MENU BAMBINO
+p3: 16.5
+p3: JUSQU’À 11 ANS /
+p3: FOR AGES 11 & UNDER
+p3: LINGUINE BOLOGNAISE
+p3: 1 LINGUINE BOLOGNESE
+p3: PIZZA MARGHERITA
+p3: MARGHERITA PIZZA
+p3: CHOISIS
+p3: TON PLAT CROUSTILLANT DE POULET FRANÇAIS, FRITES
+p3: CHICKEN TENDERS WITH FRENCH FRIES
+p3: CHOOSE YOUR DISH
+p3: MINI FONDANT AU CHOCOLAT
+p3: MINI CHOCOLATE LAVA CAKE
+p3: SALADE DE FRUITS
+p3: FRESH FRUIT SALAD
+p3: CHOISIS
+p3: BOULE DE GLACE
+p3: TON DESSERT
+p3: VANILLE, CHOCOLAT OU PISTACHE
+p3: SCOOP OF ICE CREAM :
+p3: CHOOSE YOUR DESSERT
+p3: VANILLA, CHOCOLATE OR PISTACHIO
+p3: CHOISIS
+p3: VITTEL VITTEL JUS DE POMME
+p3: TA BOISSON
+p3: CHOOSE YOUR DRINK 33cl FRAISE-FRAMBOISE 33cl DI FRUTTA 20cl
+p3: STRAWBERRY-RASPBERRY APPLE JUICE
+p3: CHOOSE YOUR DRINK
+p3: CHOOSE YOUR DESSERT FLAVOUR
+p3: MENU BAMBINO
+p4: TROUVE
+p4: ENTOURE TES
+p4: 1 RELIE LES POINTS
+p4: 4
+p4: LE BON CHEMIN 3 PÂTES PRÉFÉRÉES
+p4: ET DÉCOUVRE LE DESSIN CACHÉ
+p4: ET COLORIE LE CHEF ET LA PIZZA ET NOMME-LES
+p4: CONNECT THE DOTS AND DISCOVER
+p4: FIND THE RIGHT PATH AND CIRCLE YOUR FAVOURITE PASTA
+p4: THE HIDDEN PICTURE
+p4: COLOUR IN THE CHEF AND PIZZA SHAPES AND NAME THEM
+p4: 6 5
+p4: iloivar.7
+p4: 1
+p4: .eduoc.6
+p4: 2 3 .eilgihcnoc.5
+p4: 7
+p4: 4 .ennep.4
+p4: .inotagir.3
+p4: 1 .inoracam
+p4: 2
+p4: .2
+p4: 3 .ellafraf.1
+p4: 4
+p4: 5
+p4: 6
+p4: 7
+p4: 2
+p4: 5
+p4: CACHE-CACHE COLORIE LA VESPA
+p4: AIDE GIOVANNI DETECTIVE DOG AIDE-TOI DU MODÈLE
+p4: À RETROUVER LES CHATS CACHÉS COLOUR THE VESPA,
+p4: SUR LA COUVERTURE DE TON MENU! USE THE EXAMPLE AS A GUIDE
+p4: HIDE AND SEEK, HELP GIOVANNI THE
+p4: DOG DETECTIVE FIND THE HIDDEN CATS
+p4: ON THE COVER OF YOUR MENU!
+p4: FRANCESCO ANTONELLA
+p4: SALVATORE
+p4: AURORA

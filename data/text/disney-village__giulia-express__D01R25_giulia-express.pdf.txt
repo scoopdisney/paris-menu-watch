@@ -1,0 +1,180 @@
+p1: SUR PLACE OU À EMPORTER
+p1: EAT IN OR TAKEAWAY
+p1: PIZZA À LA PART
+p1: SLICE OF PIZZA
+p1: MENU ENFANT
+p1: MARGHERITA 5 50
+p1: 950
+p1: mozzarella fior di latte, sauce tomate-basilic, roquette
+p1: KIDS MENU
+p1: fior di latte mozzarella, tomato and basil sauce, arugula
+p1: 1 PART DE MARGHERITA OU DE REGINA
+p1: + 1 MINI MOUSSE CHOCOLAT 1 CANNOLO
+p1: OU
+p1: + 1 VITTEL 50cl OU 1 JUS DE POMME DI FRUTTA 20cl
+p1: 1 slice of Margherita or Regina pizza + 1 mini chocolate mousse or 1 cannolo
+p1: SPIANATA 6 50
+p1: spianata, mozzarella fior di latte, sauce tomate-basilic + 1 Vittel mineral water 50cl 1 apple juice 20cl
+p1: or
+p1: spianata, fior di latte mozzarella, tomato and basil sauce
+p1: REGINA 6 50
+p1: jambon aux herbes, champignons, mozzarella fior di latte,
+p1: sauce tomate-basilic
+p1: herb-seasoned ham, mushrooms, fior di latte mozzarella,
+p1: NOS FORMULES
+p1: tomato and basil sauce
+p1: OUR MENUS
+p1: ORTOLANA 6 50
+p1: 550
+p1: PETIT-DÉJEUNER
+p1: artichauts à la romaine, tomates confites, champignons,
+p1: olives, mozzarella fior di latte, sauce tomate-basilic
+p1: PIZZA REGINA BREAKFAST
+p1: Roman-style artichokes, sun-dried tomatoes, mushrooms,
+p1: olives, fior di latte mozzarella, tomato and basil sauce
+p1: JUSQU’À 11H / UNTIL 11 AM
+p1: 1 BOISSON CHAUDE (espresso, décaféiné, filtre ou noisette)
+p1: 1 hot drink (espresso, decaf, filter coffee, noisette)
+p1: +
+p1: 1 PAIN AU CHOCOLAT 1 CROISSANT 1 ARAGOSTINE
+p1: OU OU
+p1: SALADES
+p1: + 1 pain au chocolat 1 croissant 1 aragostine
+p1: or or
+p1: SALADS
+p1: PASTA ORZO 12 00
+p1: 1650
+p1: stracciatella fumée, artichaut, poivrons piquillos, pesto rosso, basilic, roquette
+p1: DÉJEUNER GIULIA
+p1: smoked stracciatella, artichoke, piquillo peppers, red pesto, basil, arugula
+p1: GIULIA LUNCH
+p1: 00
+p1: CASA GIULIA 10
+p1: poulet mariné basilic citron, œuf, romaine, croûtons focaccia, sauce César, parmesan À PARTIR DE 11H / FROM 11 AM
+p1: basil and lemon-marinated chicken, egg, romaine lettuce, focaccia croutons, Caesar dressing, Parmesan
+p1: 2 PARTS DE PIZZA 1 FOCACCIA 1 PIADINA 1 SALADE
+p1: OU OU OU
+p1: 2 slices of pizza or 1 focaccia or 1 piadina or 1 salad
+p1: +
+p1: 1 TIRAMISÙ 1 PANNA COTTA 1 SALADE D’AGRUMES 1 MOUSSE CHOCOLAT
+p1: OU OU OU
+p1: 1 tiramisu 1 panna cotta 1 citrus salad 1 chocolate mousse
+p1: or or or
+p1: +
+p1: FOCACCIA & PIADINA
+p1: 1 BOISSON FRAÎCHE
+p1: 33cl 50cl (hors bières)
+p1: OU
+p1: 1 fresh drink 33cl or 50cl (excluding beer)
+p1: FOCACCIA AND PIADINA
+p1: FOCACCIA BOLOGNA 11 00
+p1: mortadelle de Bologne, stracciatella fumée,
+p1: pesto, roquette
+p1: Bologna mortadella, smoked stracciatella, DESSERTS
+p1: pesto, arugula
+p1: PANNA COTTA MANGUE-PASSION 5 50 MARITOZZO CRÈME FOUETTÉE 6 00
+p1: Mango and Passion Fruit Panna Cotta Maritozzo with Whipped Cream
+p1: TIRAMISÙ CAFFÈ 6 00 CANNOLO CHOCOLAT 3 50
+p1: Coffee Tiramisu Chocolate Cannolo
+p1: FOCACCIA SPECKIALE 11 00
+p1: speck, pesto rosso, provolone fumé, roquette 00 00
+p1: SALADE D’AGRUMES, SIROP DE VERVEINE 6 ARAGOSTINE GIANDUJA 4
+p1: speck, red pesto, smoked provolone, arugula
+p1: Citrus Salad, Verbena Syrup Aragostine Gianduja
+p1: MOUSSE CHOCOLAT, PISTACHE 6 50 ARAGOSTINE PISTACHE 4 00
+p1: Chocolate and pistachio mousse Aragostine Pistachio
+p1: FOCACCIA VEGETARIANA 11 00
+p1: stracciatella fumée, tomates confites,
+p1: GLACES À L’ITALIENNE
+p1: olives taggiasche, pesto, roquette
+p1: smoked stracciatella, sun-dried tomatoes,
+p1: Taggiasca olives, pesto, arugula
+p1: ICE CREAM
+p1: Cornet ou pot
+p1: 450
+p1: • VANILLE • FRAISE • CHOCOLAT •
+p1: • VANILLE-FRAISE • VANILLE-CHOCOLAT •
+p1: PIADINA MORTADELLA 11 50
+p1: mortadelle de Bologne, artichauts, • vanilla • strawberry • chocolate • vanilla-strawberry • vanilla-chocolate •
+p1: stracciatella fumée, roquette
+p1: Piadina with Bologna mortadella, artichokes,
+p1: FOCACCIA BOLOGNA
+p1: smoked stracciatella, arugula
+p1: BOISSONS FRAÎCHES COCKTAILS BOISSONS CHAUDES
+p1: FRESH DRINKS HOT DRINKS
+p1: APEROL SPRITZ 25cl 9 50
+p1: COCA-COLA / COCA-COLA ZERO 3 90
+p1: 33cl VIRGIN SPRITZ GALVANINA 8 50
+p1: 20cl
+p1: Toutes nos boissons chaudes peuvent être réalisées à base de boisson
+p1: FUZE TEA PÊCHE / MENTHE-CITRON VERT 33cl 3 90
+p1: VIRGIN BELLINI GALVANINA 20cl 8 50
+p1: d’avoine Oatly et/ou en version frappée, sans supplément
+p1: OASIS TROPICAL / ORANGINA 3 90
+p1: 33cl
+p1: All our hot drinks can be made with Oatly oat milk and/or served iced, at no extra charge.
+p1: SPRITE 33cl 3 90
+p1: SAN PELLEGRINO CIAO ! PÊCHE 50
+p1: 33cl 4
+p1: ESPRESSO MASSAYA BIO / DÉCAFÉINÉ SOLELA BIO & ÉQUITABLE 3 10
+p1: SAN PELLEGRINO CIAO ! CERISE 33cl 4 50
+p1: RISTRETTO 3 10
+p1: - Espresso Massaya bio serré
+p1: S.PELLEGRINO 3 50
+p1: 50cl COCKTAILS
+p1: FILTRE 3 90
+p1: - Massaya bio méthode douce
+p1: VITTEL 50cl 3 50
+p1: NOISETTE 40
+p1: - Espresso Massaya bio, noisette de mousse de lait 3
+p1: DE FRUITS FRAIS Bio
+p1: DOUBLE ESPRESSO MASSAYA BIO 5 10
+p1: BIÈRES
+p1: CAPPUCCINO 5 10
+p1: - Espresso Massaya bio, lait, mousse de lait
+p1: FRESH ORGANIC JUICES
+p1: BEERS CHOCOLAT CHAUD VALRHONA 90
+p1: 5
+p1: CAFÉ VIENNOIS 4 30
+p1: 50 - Espresso Massaya bio, crème fouettée
+p1: 1664 BLONDE 33cl 5
+p1: ZENZERO 6 90
+p1: 24cl CHOCOLAT VIENNOIS 6 90
+p1: - Chocolat chaud Valrhona, crème fouettée
+p1: 1664 0,0% 5 50
+p1: 33cl Pomme, ananas, passion, citron, gingembre, curcuma
+p1: MOCHACCINO 5 60
+p1: - Espresso Massaya bio, chocolat chaud Valrhona
+p1: Apple, pineapple, passion fruit, lemon, ginger, turmeric
+p1: LATTE MACCHIATO 5 10
+p1: - Espresso Massaya bio, lait, mousse de lait
+p1: VINS
+p1: -
+p1: LATTE MACCHIATO AROMATISÉ 5 60
+p1: WINES
+p1: VERDE 6 90 Espresso Massaya bio, lait, mousse de lait, sirop de vanille ou caramel
+p1: 24cl
+p1: Pomme, concombre, épinards, kale, citron
+p1: BLANC AOP CHAÏ LATTE / MATCHA LATTE CEREMONY 5 60
+p1: Apple, cucumber, spinach, kale, lemon
+p1: LANGUEDOC OÉ 8 00
+p1: (vin biologique) 25cl SUPPLÉMENT SIROP - VANILLE, CARAMEL 0 90
+p1: ROSÉ
+p1: IGP MÉDITERRANÉE OÉ (vin biologique) 25cl 8 00 THÉS ANGELINA BIO 4 90
+p1: ROUGE AOP THÉS NOIRS:
+p1: Earl Grey, Darjeeling, Breakfast, Mélange Angelina, Thé Mont Blanc
+p1: CÔTES DU RHÔNE OÉ 8 00 THÉS VERTS:
+p1: (vin biologique) 25cl Sencha, Jasmin, Menthe
+p1: JUS DE FRUITS FRAIS PRESSÉS
+p1: INFUSIONS ANGELINA BIO: 4 90
+p1: CHAMPAGNES BRUTS AOP FRESHLY SQUEEZED JUICES Tilleul Menthe, Verveine, Rooibos rouge vanille
+p1: ORANGE 5 00
+p1: 25cl POUR LES ENFANTS • KIDS HOT DRINK
+p1: MOËT & CHANDON «BRUT IMPÉRIAL» 25 00
+p1: 20cl
+p1: PAMPLEMOUSSE 25cl 5 00 BABYCCINO 3 50
+p1: - lait, mousse de lait, poudre de cacao
+p1: MOËT & CHANDON «BRUT IMPÉRIAL ROSÉ» 30 00
+p1: 20cl Grapefruit Milk, milk foam, cocoa powder
+p1: Végétarien. IGP: Indication Géographique Protégée. AOP : Appellation d’Origine Protégée. Tous nos œufs sont issus d’élevages plein air sous réserve des disponibilités du marché.
+p1: Prix net en euros, service compris. Nous vous informons que vous pouvez nous demander de l’eau potable gratuitement. 11/26. Les millésimes ne sont pas indiqués sur tous nos vins et sont susceptibles d’être modifiés. Pour plus d’informations, demandez à votre maître d’hôtel. L’ABUS D’ALCOOL EST DANGEREUX POUR LA SANTÉ. À CONSOMMER AVEC MODÉRATION.
