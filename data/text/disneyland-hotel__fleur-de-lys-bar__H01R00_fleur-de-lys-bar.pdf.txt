@@ -1,781 +1,538 @@
-p1: BIENVENUE
-p1: WELCOME
-p1: Ouverture de 11h00 à 01h00
-p1: Open from 11 am to 1 am
-p3: COCKTAILS SIGNATURE
-p3: SIGNATURE COCKTAILS
-p3: Laissez-vous surprendre par nos créations
-p3: spécialement inspirées des univers de nos contes
-p3: Let yourself be surprised by our creations
-p3: specially inspired by the worlds of our fairy tales
-p3: Le Gardien / The Guardian 25 €
-p3: Vodka Belvedere Organic-Bio, jus de tomate et de
-p3: citron jaune, sauces soja et sriracha, paprika fumé,
-p3: sel, poivre / Organic Belvedere vodka, tomato and lemon
-p3: juices, soy and sriracha sauces, smoked paprika, salt, pepper
-p3: Au Bout du Rêve / Almost There 25 €
-p3: Bourbon Woodford Reserve Double Oaked, liqueur
-p3: Amaretto Adriatico, purée de yuzu, boisson au kiwi,
-p3: pâte de pistache, sirop de vanille, crème fouettée
-p3: Woodford Reserve Double Oaked bourbon, Amaretto
-p3: Adriatico liqueur, Yuzu Purée, kiwi drink, pistachio paste,
-p3: vanilla syrup, whipped cream
-p3: Pétales Envoutés / Sent Petals 25 €
-p3: Gin G’Vine Floraison, liqueur de framboises noires -
-p3: Chambord, sirop de sucre de canne, jus de citron jaune,
-p3: mousse arôme rose, nectar de myrtille sauvage, sirop
-p3: saveur fleur de sureau / G’Vine Floraison gin, black
-p3: raspberry liqueur, cane sugar syrup, lemon juice, rose flavoured
-p3: foam, wild blueberry nectar, elderflower flavour syrup
-p3: L’air du Vent 25 €
-p3: Color of the wind
-p3: Mezcal Madre Desde Siempre - Espadin, boisson
-p3: au citron vert1, cordial arôme Palo Santo, sirop
-p3: d’érable, concombre et romarin frais. Accompagné
-p3: de sa viande des grisons / Madre - Espadin mezcal,
-p3: lime drink1, Palo Santo flavoured cordial, maple syrup,
-p3: cucumber and fresh rosemary served with Grisons Meat
-p4: Tour Isolée 25 €
-p4: The lonely tower
-p4: Gin G’Vine Floraison, liqueur de fleur
-p4: de sureau - Fiorente, sirop saveur violette,
-p4: jus de citron jaune, blanc d’œuf, tonic saveur
-p4: rhubarbe-framboise
-p4: G’Vine Floraison gin, Fiorente - elderflower liqueur,
-p4: violet flavour syrup, lemon juice, egg white,
-p4: rhubarb-raspberry flavour tonic
-p4: L’explorateur / The Explorer
-p4: 25 €
-p4: Saint James - Rhum blanc agricole - Bio, liqueur
-p4: de fruit de la passion, jus de pamplemousse frais,
-p4: boisson à la goyave rose, purée de litchis,
-p4: sirop saveur hibiscus
-p4: Organic Saint James white Rum, passion fruit liqueur,
-p4: fresh grapefruit juice, pink guava drink, lychee purée, hibiscus
-p4: flavour syrup
-p4: Histoire éternelle 25 €
-p4: Tale As Old As Time
-p4: Champagne Moët & Chandon - Ice Impérial,
-p4: liqueur Italicus, nectars d’abricot et de pêche blanche,
-p4: arôme de rose
-p4: Moët & Chandon - Ice Imperial Champagne, bergamot
-p4: liqueur, apricot and peach nectars, rose flavouring
-p4: Cocktails Signature sans alcool
-p4: Non-Alcoholic Signature Cocktails
-p4: Cœur Pur / Princess in the Forest 15 €
-p4: Nectars de mangue et d’abricot, sirop de pêche blanche,
-p4: crème fouettée à l’extrait de spiruline et aromatisée
-p4: à la vanille, morceaux de fraises croustillants
-p4: Mango and apricot nectars, white peach syrup,
-p4: whipped cream with spirulina extract and vanilla flavouring,
-p4: crispy strawberry pieces
-p4: Diamant d’Innocence 15 €
-p4: Diamond in the rough
-p4: Thé au jasmin, arôme de fleur d’oranger, sirop
-p4: d’orgeat, jus de citron jaune, ginger ale, feuilles
-p4: de menthe / Jasmine tea, orange blossom flavouring,
-p4: orgeat syrup, lemon juice, ginger ale, mint leaves
-p5: COCKTAILS ICONIQUES
-p5: DU FLEUR DE LYS
-p5: ICONIC COCKTAILS
-p5: OF THE FLEUR DE LYS
-p5: Cité des Sacres Fleurie
-p5: 25 €
-p5: Champagne Coronation
-p5: Champagne Moët & Chandon - Ice Impérial Rosé - demi sec,
-p5: liqueur de fleur de sureau - Fiorente, purée de litchis, boisson
-p5: à la framboise, accompagné de son biscuit rose de Reims
-p5: Moët & Chandon Champagne - Ice Impérial Rosé - demi-sec, elderflower
-p5: liqueur - Fiorente, lychee purée, raspberry drink, served with its pink biscuit
-p5: from Reims
-p5: Jardin d’Eté de sa Majesté 25 €
-p5: Berry Bloom
-p5: Rhum Flor de Caña Extra Seco 4 ans, crème de cassis, Kombucha
-p5: Bio parfum framboise-hibiscus, jus de citron vert1, nectar de cerise1
-p5: et purée de fruits rouges, feuilles de menthe
-p5: Flor de Caña Extra Seco 4 years, blackcurrant liqueur, organic raspberry-
-p5: hibiscus flavour Kombucha, lime juice1, cherry nectar1 and red berries purée,
-p5: mint leaves
-p5: Royau-Thé Florale 15 €
-p5: Royal Garden Tea
-p5: SANS ALCOOL - ALCOHOL-FREE
-p5: Thé pétillant Blå - Bio, sirop saveur fleur de sureau, purée de litchis,
-p5: boisson à la framboise, accompagné de son biscuit rose de Reims
-p5: Blå Sparkling tea, elderflower flavoured syrup, lychee purée, raspberry drink,
-p5: served with its pink biscuit from Reims
-p5: Queen Tonic SANS ALCOOL - ALCOHOL-FREE 15 €
-p5: Tonic saveur Méditerranéenne, concombre frais,
-p5: baies de genièvre, jus de citron frais, grenades et romarin frais
-p5: Mediterranean flavour tonic, fresh cucumber, juniper berries,
-p5: fresh lemon juice, fresh pomegranate and rosemary
-p6: COCKTAILS CLASSIQUES
-p6: CLASSIC COCKTAILS
-p6: Experience Champagne
-p6: Bellini
-p6: 22 €
-p6: Champagne Pierre Mignon Grande Réserve brut,
-p6: nectar de pêche blanche / Champagne Pierre Mignon
-p6: Grand Réserve brut, peach nectar
-p6: Champagne Cocktail 22 €
-p6: Champagne Pierre Mignon Grande Réserve brut,
-p6: cognac Courvoisier VSOP, Angostura aromatic bitters, sucre roux
-p6: Champagne Pierre Mignon Grande Réserve brut,
-p6: cognac Courvoisier VSOP, Angostura aromatic bitters, brown sugar
-p6: French 75 22 €
-p6: Champagne Pierre Mignon Grande Réserve brut,
-p6: gin G’Vine Floraison, sirop de sucre de canne, jus de citron frais
-p6: Champagne Pierre Mignon Grande Réserve brut,
-p6: G’Vine-Floraison gin, cane sugar syrup, fresh lemon juice
-p6: Old Cuban
-p6: 22 €
-p6: Champagne Pierre Mignon Grande Réserve brut,
-p6: Rhum Flor de Caña Extra Seco 4 ans, Angostura aromatic bitters,
-p6: boisson au citron vert1, sirop de sucre de canne, feuilles de menthe
-p6: Champagne Pierre Mignon Cuvée Grande Réserve brut, Flor de Cana
-p6: Extra Seco 4 years old Rum, Angostura aromatic bitters, lime drink1, cane sugar
-p6: syrup, mint leaves
-p6: Short Drinks
-p6: Espresso Martini 20 €
-p6: Vodka Belvedere Organic-Bio, liqueur de café - Fair,
-p6: espresso Lavazza, sirop de sucre de canne / Organic Belvedere vodka,
-p6: Fair - coffee liqueur, Lavazza espresso, cane sugar syrup
-p6: Caïpirinha
-p6: 20 €
-p6: Cachaça Magnífica de Faria - Tradicional Ipê, morceaux de citron
-p6: vert frais, sucre roux / Magnífica de Faria - Tradicional Ipê cachaça ,
-p6: fresh lime, brown sugar
-p6: Dry Martini 20 €
-p6: Gin G’Vine Floraison, vermouth royal - La Quintinye - extra dry,
-p6: olive verte / G’Vine Floraison gin, La Quintinye - extra dry - royal vermouth,
-p6: green olive
-p6: Manhattan 20 €
-p6: Bulleit Rye Frontier, vermouth royal - La Quintinye - rouge,
-p6: Angostura aromatic bitters / Bulleit Rye Frontier, La Quintinye - red
-p6: - royal vermouth, Angostura aromatic bitters
-p7: Margarita 20 €
-p7: Tequila blanco El Espolón, Cointreau, boisson au citron vert1
-p7: El Espolón blanco tequila, Cointreau, lime drink1
-p7: Bourbon Old Fashioned 20 €
-p7: Maker’s Mark Bourbon, Angostura aromatic bitters, Perrier®, sucre
-p7: Maker’s Mark Bourbon, Angostura aromatic bitters, Perrier®, sugar
-p7: Cosmopolitan 20 €
-p7: Vodka Belvedere Organic - bio, Cointreau, nectar de cranberry1,
-p7: boisson au citron vert1
-p7: Organic Belvedere vodka, Cointreau, cranberry nectar1, lime drink1
-p7: Negroni 20 €
-p7: Campari Cask Tales, vermouth royal - La Quintinye - rouge,
-p7: gin G’Vine Floraison
-p7: Cask Tales Campari, La Quintinye - red - royal vermouth,
-p7: G’Vine Floraison gin
-p7: Mocha Martini 20 €
-p7: Vodka Belvedere Organic - bio, liqueur saveur chocolat royal,
-p7: espresso Lavazza, lait demi-écremé
-p7: Organic Belvedere vodka, royal chocolate flavour liqueur, Lavazza espresso,
-p7: semi-skimmed milk
-p7: long Drinks
-p7: Moscow Mule 20 €
-p7: Vodka Belvedere Organic - Bio, Ginger Beer, boisson au citron vert1
-p7: Organic Belvedere vodka, Ginger Beer, lime drink1
-p7: Bloody Mary 20 €
-p7: Vodka Belvedere Organic - bio, jus de tomate et de citron frais,
-p7: Tabasco, sauce Worcestershire, sel au céleri
-p7: Organic Belvedere Vodka, tomato and fresh lemon juices, Tabasco,
-p7: Worcestershire sauce, celery salt
-p7: Planter’s Punch 20 €
-p7: Rhum Flor de Caña Extra Seco 4 ans et Flor de Caña 12 ans,
-p7: Angostura aromatic Bitters, jus d’ananas1 et d’orange,
-p7: sirop de grenadine
-p7: Flor de Caña Extra Seco 4 and Flor de Caña 12 year-old rum,
-p7: Angostura aromatic bitters, pineapple1 and orange juices, grenadine syrup
-p7: Hugo Spritz 20 €
-p7: Liqueur de fleur de sureau - Fiorente, DOC Prosecco Extra Dry,
-p7: Perrier®, morceaux de citron vert frais, feuilles de menthe
-p7: Fiorente - Elderflower liqueur, DOC Prosecco Extra Dry, Perrier®,
-p7: fresh lime, mint leaves
-p7: Paloma 20 €
-p7: Tequila blanco El Espolón, jus de pamplemousse frais,
-p7: boisson au citron vert1, sirop d’agave, Perrier®, sel
-p7: El Espolón blanco tequila, fresh grapefruit juice, lime drink1,
-p7: agave syrup, Perrier®, salt
-p8: CHAMPAGNES
-p8: coupe 15 cl
-p8: Louis Roederer - Collection 246
-p8: 28 €
-p8: Taittinger - brut Réserve
-p8: 20 €
-p8: Moët & Chandon - Grand Vintage - extra brut
-p8: 28 €
-p8: Taittinger - Prestige rosé
-p8: 24 €
-p8: Moët & Chandon - Ice Impérial Rosé - demi sec
-p8: 24 €
-p8: 75 cl
-p8: Brut
-p8: Taittinger - brut Réserve
-p8: 92 €
-p8: Veuve Clicquot - Brut Carte Jaune
-p8: 110 €
-p8: Louis Roederer - Collection 246
-p8: 129 €
-p8: Moët & Chandon - Impérial - brut
-p8: 102 €
-p8: Bollinger - Spéciale Cuvée - brut
-p8: 129 €
-p8: Pierre Mignon - Blanc de noirs - brut
-p8: 92 €
-p8: Moët & Chandon - Grand Vintage - extra brut
-p8: 129 €
-p8: Billecart-Salmon - Brut “sous-bois”
-p8: 150 €
-p8: Brut Rosé 75 cl
-p8: Taittinger - Prestige rosé
-p8: 110 €
-p8: Moët & Chandon - Ice Impérial Rosé - demi sec
-p8: 110 €
-p8: Billecart-Salmon - Brut - Rosé
-p8: 150 €
-p8: 75 cl
-p8: Cuvées Prestige
-p8: Cuvée Disneyland® Hotel
-p8: 160 €
-p8: Champagne millésimé 2015 - brut
-p8: Cette cuvée est spécialement habillée et coiffée
-p8: pour le Disneyland® Hotel, elle a été imaginée et élaborée
-p8: par la Maison Pierre Mignon / Imagined and made specially
-p8: for Disneyland Hotel by Maison Pierre Mignon
-p8: Dom Pérignon - Vintage - Brut
-p8: 400 €
-p8: Krug - Grande Cuvée - Brut
-p8: 450 €
-p8: Taittinger - Comtes de Champagne
-p8: Blanc de blancs
-p8: 300 €
-p8: Louis Roederer - Cristal
-p8: 500 €
-p8: Perrier-Jouët - Belle Epoque - Brut
-p8: 360 €
-p8: Amour de Deutz - Brut
-p8: 250 €
-p8: Veuve Clicquot - La Grande Dame - Brut
-p8: 340 €
-p8: Ruinart - Blanc de blancs
-p8: 200 €
-p9: BIÈRES ET CIDRE
-p9: BEERS AND CIDER
-p9: 25 cl 50 cl
-p9: Bières pression / Draught Beers
-p9: 1664® Premium
-p9: 9 € 14 €
-p9: Grimbergen d’Abbaye blonde
-p9: 10 € 14 €
-p9: Bottled Beers 33 cl
-p9: Bières bouteille /
-p9: Heineken
-p9: 12 €
-p9: Desperados
-p9: 12 €
-p9: Corona Extra
-p9: 12 €
-p9: Briarde Blanche
-p9: 13 €
-p9: Guinness Draught 50 cl
-p9: 15 €
-p9: Grimbergen d’Abbaye rouge
-p9: 13 €
-p9: 27,5 cl
-p9: Cidre / Cider
-p9: La Mordue Original - Cidre aromatisé
-p9: 9 €
-p9: Flavoured cider
-p9: APÉRITIFS
-p9: Vermouth 6 cl
-p9: La Quintinye - Vermouth Royal Rouge / Red
-p9: 18 €
-p9: La Quintinye - Vermouth Royal Blanc / White
-p9: 18 €
-p9: La Quintinye - Vermouth Royal Extra dry
-p9: 18 €
-p9: Carpano Antica Formula
-p9: 21 €
-p9: 6 cl
-p9: Bitter
-p9: Campari Cask Tales
-p9: 18 €
-p9: Aperol
-p9: 16 €
-p9: Anisé 4 cl
-p9: Ricard - Pastis de Marseille
-p9: 16 €
-p9: Absinthe Pernod
-p9: 21 €
-p9: Gentiane 6 cl
-p9: Suze
-p9: 16 €
-p9: Porto 6 cl
-p9: Graham’s Six Grapes - Reserve Ruby Port
-p9: 16 €
-p9: Xérès 6 cl
-p9: DO Xérès Jerez Sherry - Tio Pepe - Palomino Fino
-p9: 18 €
-p9: Vegan
-p10: SPIRITUEUX
-p10: SPIRITS
-p10: 4 cl
-p10: Gins
-p10: France
-p10: G’Vine - Floraison
-p10: 18 €
-p10: Madlord
-p10: 18 €
-p10: Angleterre / England
-p10: Bombay Sapphire - 1er Cru Murcian Lemon
-p10: 20 €
-p10: Ecosse / Scotland
-p10: Tanqueray - N°Ten
-p10: 18 €
-p10: Tobermory - Isle of Mull - Hebridean Gin
-p10: 18 €
-p10: Hendrick’s
-p10: 18 €
-p10: Japon / Japan
-p10: Ki No Bi - Kyoto Dry Gin
-p10: 21 €
-p10: Roku Gin 6
-p10: 18€
-p10: Vodkas 4 cl
-p10: France
-p10: Grey Goose
-p10: 18 €
-p10: Pologne / Poland
-p10: Belvedere Organic - bio
-p10: 18 €
-p10: Montenegro
-p10: Beluga - Noble
-p10: 20 €
-p10: 4 cl
-p10: Tequilas
-p10: El Espolón Blanco
-p10: 18 €
-p10: Reposado - Calle 23
-p10: 21 €
-p10: Patrón - El Cielo
-p10: 30 €
-p10: 4 cl
-p10: Mezcal
-p10: Madre Desde Siempre - Espadin
-p10: 18 €
-p10: 4 cl
-p10: Cachaça
-p10: “Magnifica” de Faria - Tradicional Ipê
-p10: 18 €
-p10: Pisco 4 cl
-p10: Pisco del Perú - 1615 - Puro Quebranta
-p10: 18 €
-p10: 4 cl
-p10: Rhums / Rum
-p10: caraïbes
-p10: Angostura - 5 ans
-p10: 18 €
-p10: République Dominicaine
-p10: Barceló Imperial
-p10: 21 €
-p11: Martinique
-p11: AOC Saint James - Rhum Blanc Agricole - Bio
-p11: 18 €
-p11: Guatemala
-p11: Ron Zacapa - 23 - Solera Gran reserva
-p11: 21 €
-p11: Ron Zacapa - Royal - Solera Gran reserva especial
-p11: 30 €
-p11: Venezuela
-p11: Santa Teresa - 1796
-p11: 21 €
-p11: Nicaragua
-p11: Flor de Caña - 12 ans
-p11: 18 €
-p11: Flor de Caña - 25 ans
-p11: 30 €
-p11: 4 cl
-p11: Whiskies / whiskeys
-p11: France
-p11: Alfred Giraud - Harmonie
-p11: 30 €
-p11: Alfred Giraud - Exploratory Range - Voyage
-p11: 30 €
-p11: Écosse / Scotland
-p11: Auchentoshan 12 ans - Lowlands
-p11: 18 €
-p11: Highland Park 12 ans - Viking Honour - Orcades
-p11: 18 €
-p11: Bowmore 15 ans - Islay single malt Scotch Whisky
-p11: 18 €
-p11: Lagavulin 16 ans - Islay single malt Scotch Whisky
-p11: 21 €
-p11: Bunnahabhain 25 ans - Islay single malt Scotch Whisky
-p11: 36 €
-p11: Oban 14 ans - Highlands
-p11: 21 €
-p11: The Macallan Double Cask 12 ans - Speyside
-p11: 21 €
-p11: Chivas Regal 12 ans - Speyside
-p11: 18 €
-p11: Royal Salute The Signature Blend 21 ans - Speyside
-p11: 30 €
-p11: Irlande / Ireland
-p11: The Sexton Single malt Irish Whiskey
-p11: 18 €
-p11: Connemara Distillers Edition
-p11: 18 €
-p11: Japon / Japan
-p11: The Hakushu 12 ans
-p11: 24 €
-p11: Nikka Coffey Malt Whisky
-p11: 24 €
-p11: Hatozaki 12 ans - Umeshu Cask Finish
-p11: 18 €
-p11: U.S.A
-p11: Jack Daniel’s - Single Barrel Select
-p11: 18 €
-p11: Maker’s Mark Bourbon
-p11: 18 €
-p11: Woodford Reserve - Double Oaked
-p11: 21 €
-p11: Bulleit Rye - Frontier Whiskey
-p11: 18 €
-p12: DIGESTIFS ET LIQUEURS
-p12: 4 cl
-p12: Cognacs
-p12: Courvoisier VSOP
-p12: 18 €
-p12: Courvoisier XO
-p12: 30 €
-p12: Rémy Martin XO - Cognac Fine Champagne
-p12: 30 €
-p12: AOC Cognac Borderies - Royal Banquet - Camus
-p12: 55 €
-p12: Rémy Martin Louis XIII - Cognac Grande Champagne
-p12: 300 €
-p12: 4 cl
-p12: Armagnacs
-p12: Château de Laubade - Bas Armagnac VSOP
-p12: 18 €
-p12: 4 cl
-p12: Calvados
-p12: Le Domfrontais - Christian Drouin
-p12: 18 €
-p12: 4 cl
-p12: Liqueurs
-p12: Amaretto Adriatico
-p12: 16 €
-p12: Bailey’s - The Original Irish Cream
-p12: 16 €
-p12: Drambuie
-p12: 16 €
-p12: Southern Comfort
-p12: 16 €
-p12: Génépi Dolin
-p12: 16 €
-p12: Cointreau
-p12: 16 €
-p12: Grand Marnier Cuvée Louis-Alexandre
-p12: 16 €
-p12: Grand Marnier Quintessence
-p12: 220 €
-p12: Liqueur de café - Fair
-p12: 16 €
-p12: Liqueur de Noisette - Frangelico
-p12: 16 €
-p12: Get 27
-p12: 16 €
-p12: Get 31
-p12: 16 €
-p12: Limoncello Mamma Mia
-p12: 16 €
-p12: Pomme Verte
-p12: 16 €
-p12: Maraschino Luxardo
-p12: 16 €
-p12: Sambuca
-p12: 16 €
-p13: VINS
-p13: WINE
-p13: 15 cl 75 cl
-p13: Vins Blancs / White Wine
-p13: AOP Sancerre - Cuvée du Connétable
-p13: 13 € 59 €
-p13: Château de Sancerre - Sauvignon blanc
-p13: Vin de France - Romorantin - Cuvée du Roy
-p13: 15 € 68 €
-p13: Domaine national de Chambord - Bio
-p13: Cuvée Disneyland® Paris - AOP La Clape
-p13: 10 € 45 €
-p13: Château L’Hospitalet - Bio - Demeter
-p13: AOC Alsace - Gewurztraminer Vendange
-p13: 19 € 86 €
-p13: Tardive - Famille Hugel
-p13: AOC Chablis 1er Cru - Côte de Léchet
-p13: 15 € 68 €
-p13: La Chablisienne
-p13: Vins Rouges / Red Wine
-p13: AOC Givry 1er Cru - La Grande Berge
-p13: 15 € 68 €
-p13: Domaine Goubard
-p13: AOC Saint-Emilion Grand Cru
-p13: 17 € 77 €
-p13: Château Capet-Guillier
-p13: AOC Cheverny - Château de Chambord
-p13: 11 € 48 €
-p13: Pinot Noir - Bio
-p13: AOC Châteauneuf-du-Pape
-p13: 17 € 77 €
-p13: L’Oratoire des Papes
-p13: Cuvée Disneyland® Paris - AOP La Clape
-p13: 10 € 45 €
-p13: Château L’Hospitalet - Bio - Demeter
-p13: Vin Rosé / Rosé Wine
-p13: AOC Côtes de Provence - Rose et Or
-p13: 13 € 59 €
-p13: Château Minuty
-p14: RECETTES BARISTA
-p14: BARISTA SPECIALS
-p14: Latte Cold Brew glacé / Cold Brew latte
-p14: 13 €
-p14: Lait, concentré de Cold Brew parfum café
-p14: Milk, Coffee flavoured cold brew concentrate
-p14: Café Cardamome glacé / Iced cardamom coffee
-p14: 14 €
-p14: Café, sirop de sucre de canne, cardamome,
-p14: arôme fleur d’oranger, Perrier® / Coffee, cane sugar syrup, cardamom,
-p14: orange blossom flavour, Perrier®
-p14: Café au lait, sirop de vanille, mousse de lait,
-p14: 14 €
-p14: émietté de speculoos, servi chaud ou froid
-p14: Coffee with milk, vanilla syrup, milk foam,
-p14: crumbled speculoos, served hot or cold
-p14: Café macchiato, sirop caramel, mousse de lait,
-p14: 14 €
-p14: émietté de biscuit, servi chaud ou froid
-p14: Coffee macchiato, caramel flavour syrup, milk foam,
-p14: crumbled biscuit, served hot or cold
-p14: Chocolat, sirop saveur noisette, crème fouettée,
-p14: 14 €
-p14: éclats d’amandes et de noisettes caramélisées,
-p14: servi chaud ou froid / Chocolate, hazelnut flavour syrup,
-p14: whipped cream, caramelised almond and hazelnut pieces,
-p14: served hot or cold
-p14: EFFERVESCENTS SANS ALCOOL
-p14: SPARKLING NON-ALCOHOLIC
-p14: 15 cl 75 cl
-p14: Thé pétillant Blå - Bio / Blå sparkling Tea - Organic
-p14: 10 € 49 €
-p14: Nooh by La Coste - Effervescent rosé
-p14: 13 € 60 €
-p14: 0% alcool
-p14: Bière 1664® 0,0% 33 cl
-p14: 8,5 €
-p15: BOISSONS FRAÎCHES
-p15: COLD DRINKS
-p15: 25 cl 33 cl
-p15: Jus d’orange
-p15: 11 €
-p15: Orange juice
-p15: Jus de pomme
-p15: 11 €
-p15: Apple juice
-p15: Nectar de fraise
-p15: 11 €
-p15: Strawberry flavour nectar
-p15: Nectar de poire
-p15: 11 €
-p15: Pear flavour nectar
-p15: Nectar de fruit de la passion
-p15: 11 €
-p15: Passion fruit flavour nectar
-p15: Nectar de mangue
-p15: 11 €
-p15: Mango flavour nectar
-p15: Nectar de myrtille
-p15: 11 €
-p15: Blueberry flavour nectar
-p15: Coca-Cola ORIGINAL
-p15: 9 €
-p15: Coca-Cola ZÉRO SUCRES / Sugar Free
-p15: 9 €
-p15: Sprite
-p15: 9 €
-p15: Fanta Orange
-p15: 9 €
-p15: FuzeTea Pêche Intense
-p15: 9 €
-p15: FuzeTea Peach Black Tea
-p15: Kombucha Bio Original
-p15: 9 €
-p15: Kombucha Bio Original saveur framboise-hibiscus
-p15: 9 €
-p15: Organic Kombucha raspberry-hibiscus flavoured
-p15: Bundaberg Ginger Beer 37,5 cl
-p15: 12 €
-p15: Perrier®
-p15: 7 €
-p15: Notre sélection de Tonic / Our selection of Tonic 20 cl
-p15: 9 €
-p15: Indian, saveur Mediterranéenne, saveur fleur de sureau,
-p15: saveur framboise-rhubarbe / Indian, Mediterranean flavour,
-p15: Elderflower flavour, Raspberry-rhubarb flavour
-p15: EAUX MINÉRALES
-p15: MINERAL WATER
-p15: Vittel® 50 cl
-p15: 8 €
-p15: S.Pellegrino® 50 cl
-p15: 9 €
-p16: CAFÉTERIE - BOISSONS CHAUDES
-p16: HOT DRINKS
-p16: Espresso 100% Arabica
-p16: 7 €
-p16: Double Espresso 100% Arabica
-p16: 8 €
-p16: Café long 100% Arabica / Coffee
-p16: 7 €
-p16: Espresso mono-origine Ethiopie - Kafa
-p16: 8 €
-p16: Single-origin Ethiopia - Kafa
-p16: Double Espresso mono-origine Ethiopie - Kafa
-p16: 9 €
-p16: Single-origin Ethiopia - Kafa
-p16: Café long mono-origine Ethiopie - Kafa
-p16: 8 €
-p16: Single-origin Ethiopia - Kafa Large coffee
-p16: Café au lait / Coffee with milk
-p16: 11 €
-p16: Macchiato
-p16: 11 €
-p16: Cappuccino
-p16: 11 €
-p16: Mocaccino
-p16: 12 €
-p16: Collection Chocolat Chaud Mix & Enjoy
-p16: 11 €
-p16: Hot Chocolate Collection - Mix & Enjoy
-p16: Chocolat noir ou chocolat au lait et éclats de caramel beurre salé
-p16: ou chocolat au lait “surprise”/ Dark or milk chocolate with salted butter
-p16: caramel shards, or “surprise” milk chocolate
-p16: Chocolat Viennois / Viennese chocolate
-p16: 11 €
-p16: Espresso décaféiné / Decaffeinated espresso
-p16: 7 €
-p16: Double espresso décaféiné / Double espresso decaffeinated
-p16: 8 €
-p16: Café long décaféiné / Decaffeinated coffee 7 €
-p16: Café décaféiné au lait / Decaffeinated coffee with milk
-p16: 8 €
-p16: Notre sélection de thés et infusions Betjeman & Barton
-p16: 8 €
-p16: Our selection of Betjeman & Barton teas
-p16: Verre de lait, chaud ou froid / Glass of hot or cold milk
-p16: 6 €
-p16: Toutes nos recettes de boissons chaudes peuvent être réalisées
-p16: avec une boisson végétale en remplacement du lait
-p16: All our hot drink recipes can be made
-p16: with plant-based drinks as a substitute for milk
-p17: À PARTAGER
-p17: PERFECT FOR SHARING
-p17: De 11h00 à 00h00
-p17: From 11 am to 12 am
-p17: Caviar Osciètre français 30 g, blinis
-p17: 100 €
-p17: et crème d’Isigny AOP /French Ossetra caviar 30 g,
-p17: blinis and Isigny PDO cream
-p17: Charcuteries ibériques et pain au levain toasté
-p17: 23 €
-p17: Iberian cured meats and toasted sourdough bread
-p17: Jambon, lomo, chorizo et saucisson / Ham, lomo, chorizo and sausage
-p17: Fromages affinés et pain au levain toasté
-p17: 28 €
-p17: Matured cheeses and toasted sourdough bread
-p17: Brie de Meaux, Coulommiers, comté et chèvre
-p17: Brie de Meaux, Coulommiers, comté and Goat’s Cheese
-p17: Charcuteries ibériques, fromages affinés et pain au levain toasté
-p17: 30 €
-p17: Iberian cured meats, mature cheeses with toasted sourdough bread
-p17: Accompagné de chutney de mangue et confit d’oignons
-p17: Served with mango chutney and onion confit
-p17: Légumes croquants à partager, sauce à la ciboulette
-p17: 21 €
-p17: Crisp raw vegetables with a chive sauce
-p17: Houmous, purée d’avocat et concombre à la menthe,
-p17: 21 €
-p17: accompagné de pain pita croustillant / Hummus, avocado
-p17: and cucumber with mint puree, served with crispy pita bread
-p17: SNACKS
-p17: Salés / Savory
-p17: Stracciatella di bufala à la truffe noire, huile d’olive
-p17: 26 €
-p17: extra vierge et pain au levain toasté / Stracciatella di bufala
-p17: with black truffle, extra virgin olive oil and toasted sourdough
-p17: Rolls de homard, mayonnaise à la vanille,
-p17: 35 €
-p17: pomme verte et sucrine / Lobster rolls, vanilla mayonnaise,
-p17: green apple and lettuce
-p17: Fait à partir de pâte à croissant et “à manger avec les doigts”
-p17: Made from croissant dough and “eatable with your fingers”
-p17: Les 2 “Croq” toastés au comté AOP et à la dinde
-p17: 26 €
-p17: Toasted turkey and Comté PDO croqs
-p17: Gâteau de crabe croustillant, mayonnaise au paprika
-p17: 25 €
-p17: doux fumé / Crispy crab cake with smoked spiced mayonnaise
-p17: Manchons de poulet caramelisés façon barbecue
-p17: 26 €
-p17: Barbecued caramelised chicken drumsticks
-p17: Chips “Pipers®” 45 g
-p17: 8 €
-p17: Pipers® Potato Crisps
-p18: Sucrés / Sweet
-p18: Fondant au chocolat, crème fouettée à la vanille bourbon,
-p18: 15 €
-p18: sauce caramel / Chocolate fondant, bourbon vanilla whipped
-p18: cream, caramel sauce
-p18: Trio de crèmes brûlées (vanille, pistache, chocolat)
-p18: 15 €
-p18: Trio of creme brûlée (vanilla, pistachio, chocolate)
-p18: Noble Cour de Mignardises / The Court’s Sweet Favours
-p18: 13 €
-p18: Financier, tuile dentelle orange et amandes, biscuit rose
-p18: de Reims et fruits / Financier cake, orange lace and almond tile,
-p18: biscuit from Reims and fruit
-p18: Missive Royale / A Regal Invitation
-p18: 14 €
-p18: Crêpe tiède et cachetée avec du chocolat, accompagnée d’une sauce
-p18: au choix : Sauce chocolat ou Sauce caramel au beurre salé ou Sucre
-p18: parfumé à la vanille Bourbon / Warm crepe sealed with chocolate, served
-p18: with your choice of: chocolate sauce, salted butter caramel sauce or vanilla
-p18: Bourbon sugar
-p18: Le cookie chocolat-pistaches et amandes caramélisées
-p18: 13 €
-p18: Chocolate-pistachio and caramelised almond cookie
-p18: Le cookie chocolat-pistaches et amandes caramélisées
-p18: 14 €
-p18: et son verre de lait
-p18: Chocolate-pistachio and caramelised almond cookie
-p18: and a glass of milk
-p18: Le cookie tout chocolat / Chocolate cookie
-p18: 13 €
-p18: Le cookie tout chocolat et son verre de lait
-p18: 14 €
-p18: Chocolate cookie and a glass of milk
-p18: Macaron de Haut-Rang / Majestic Macaron
-p18: 18 €
-p18: Macaron aux framboises et crème Chantilly à la vanille
-p18: Raspberry macaron with vanilla whipped cream
-p18: 1 - Jus à base de concentré de fruit / Made from concentrated fruit juice
-p18: Un recueil d’informations sur la présence d’allergènes dans nos plats
-p18: est disponible, n’hésitez pas à vous signaler et à le demander
-p18: à l’un de nos Cast Members.
-p18: A list of the allergens present in our dishes is available upon request
-p18: with any of our Cast Members; please make a Cast Member aware
-p18: of any allergies you may have.
-p18: 62/10
-p18: Eau potable à votre disposition / Drinking water available
-p18: -
-p18: yensiD©
-p18: Prix nets / Tax included
+p1: 11h00 01h00
+p1: HOR AIRES D ’O UVERT URE DE À
+p1: OPENING HOURS FROM 11.00 A.M. UNTIL 1.00 A.M.
+p1: 4 cl
+p1: COCKTAILS SIGNATURE CHAMPAGNES Vodkas
+p1: SIGNATURE COCKTAILS France
+p1: Le Philtre Organic - Bio
+p1: Laissez-vous surprendre par nos créations spécialement inspirées 15 cl 18 €
+p1: coupe
+p1: des univers de nos contes. Taittinger - Brut Réserve Grey Goose
+p1: 20 € 18 €
+p1: Let yourself be surprised by our creations specially inspired Taittinger - Prestige rosé
+p1: 24 € Pologne / Poland
+p1: by the worlds of our fairy tales.
+p1: Belvedere Organic
+p1: Moët & Chandon - Ice Impérial Rosé - demi-sec 18 €
+p1: 24 €
+p1: Louis Roederer - Collection 246
+p1: 28 € Montenegro
+p1: Beluga - Noble
+p1: 20 cl Moët & Chandon - Grand Vintage - extra brut 20 €
+p1: Le Gardien 25 € 28 €
+p1: The Guardian
+p1: Vodka Belvedere Organic, jus de tomate et de citron jaune, 4 cl
+p1: 75 cl Tequilas
+p1: Brut
+p1: sauces soja et sriracha au combava, paprika doux fumé,
+p1: El Espolón Blanco
+p1: sel et poivre de Sichuan / Organic Belvedere vodka, tomato and lemon juices, Taittinger - Brut Réserve 18 €
+p1: 92 €
+p1: Reposado - Calle 23
+p1: soya and cobava sriracha sauces, smoked paprika, salt and Sichuan pepper Pierre Mignon - Blanc de noirs - brut 21 €
+p1: 92 €
+p1: Patrón - El Cielo
+p1: 30 €
+p1: Moët & Chandon - Impérial - brut
+p1: 14 cl 102 €
+p1: Au Bout du Rêve 25 €
+p1: Almost There Veuve Clicquot - Brut Carte Jaune
+p1: 110 € Mezcal 4 cl
+p1: Bourbon Woodford Reserve - Double Oaked, liqueur Amaretto
+p1: Louis Roederer - Collection 246
+p1: 129 € Madre Desde Siempre - Espadin
+p1: Adriatico, purée de yuzu, boisson au kiwi, pâte de pistache, 18 €
+p1: sirop de vanille et crème fouettée / Woodford Reserve Double Oaked Bollinger - Special Cuvée - brut
+p1: 129 €
+p1: bourbon, Amaretto Adriatico liqueur, Yuzu Purée, kiwi drink, pistachio paste, Moët & Chandon - Grand Vintage - extra brut 4 cl
+p1: 129 € Cachaça
+p1: vanilla syrup and whipped cream
+p1: Billecart-Salmon - Brut sous-bois Magnifica de Faria - Tradicional Ipê
+p1: 150 € 18 €
+p1: Pétales Envoutés 10 cl
+p1: 25 €
+p1: 75 cl Pisco 4 cl
+p1: Sent Petals Brut Rosé
+p1: G in G ’V i n e F l o r a i s o n , l i q u e u r d e f ra m b o is e s n o ir e s - C h a m b o r d , Pisco del Perú - 1615 - Quebranta - Puro
+p1: Taittinger - Prestige rosé 18 €
+p1: sir op d e s u c r e d e c a n n e , ju s d e ci t r o n ja u n e , m o u s s e d e la i t a r ô m e 110 €
+p1: Moët & Chandon - Ice Impérial Rosé - demi-sec
+p1: rose, nectar de myrtille sauvage et sirop saveur fleur de sureau 110 €
+p1: 4 cl
+p1: Rhums / Rum
+p1: G’Vine Floraison gin, Chambord - black raspberry liqueur, cane sugar syrup, Billecart-Salmon - Brut - Rosé
+p1: 150 €
+p1: lemon juice, rose flavour milk foam, wild blueberry nectar and elderflower
+p1: Caraïbes
+p1: flavour syrup Angostura 5 ans Superior Gold
+p1: 75 cl 18 €
+p1: Cuvées Prestige
+p1: 9 cl Cuvée Disneyland® Hotel Martinique
+p1: L’air du Vent 25 € 160 €
+p1: Pierre Mignon - Millésime 2015 AOC Martinique - Saint James - Rhum Blanc Agricole - Bio
+p1: Color of the wind 18 €
+p1: Mezcal Madre Desde Siempre - Espadin, boisson au citron vert1, Cette cuvée est spécialement habillée et coiffée
+p1: A1710 Cheval Bondieu
+p1: pour le Disneyland® Hotel, elle a été imaginée et élaborée 25 €
+p1: cordial arôme Palo Santo, sirop d’érable, concombre et romarin frais.
+p1: Accompagné de sa viande des Grisons / Madre - Espadin mezcal, par la Maison Pierre Mignon / Imagined and made specially
+p1: Guatemala
+p1: for Disneyland Hotel by Maison Pierre Mignon
+p1: lime drink, Palo Santo flavoured cordial, maple syrup, cucumber and Ron Zacapa - 23 - Solera Gran reserva
+p1: 21 €
+p1: fresh rosemary. Served with Grisons Meat. Ruinart - Blanc de blancs
+p1: 200 € Ron Zacapa - Royal - Solera Gran reserva especial
+p1: 30 €
+p1: Deutz - Amour de Deutz - brut
+p1: Tour Isolée 15 cl 250 € Réunion
+p1: 25 €
+p1: Taittinger - Comtes de Champagne
+p1: The lonely tower 300 € Rhum blanc Savanna Intense 41.3
+p1: 15 €
+p1: Gin G’Vine Floraison, liqueur de fleur de sureau - Fiorente, sirop Grands Crus Blanc de blancs
+p1: saveur violette, jus de citron jaune, blanc d’oeuf, purée de fruits rouges Nicaragua
+p1: Veuve Clicquot - La Grande Dame - brut
+p1: 340 €
+p1: et Tonic Water Original / G’Vine Floraison gin, Fiorente - elderflower liqueur, Flor de Caña - 12 ans
+p1: 18 €
+p1: Perrier-Jouët - Belle Epoque - brut
+p1: violet syrup, lemon juice, egg white, red fruit puree and Tonic Water Original 360 € Flor de Caña - 25 ans
+p1: 30 €
+p1: Dom Pérignon - Vintage - brut
+p1: 400 €
+p1: L ’ ex p l o r a t e u r 30 cl
+p1: 25 € Krug - Grande Cuvée - brut 4 cl
+p1: 450 € Whiskies / Whiskeys
+p1: T h e E x p l o r e r
+p1: Saint James - Rhum blanc agricole, liqueur de fruit de la passion, Louis Roederer - Cristal
+p1: 500 € France
+p1: jus de pamplemousse, boisson à la goyave rose, purée de litchis
+p1: Bellevoye - Triple malt - Finition grain fin
+p1: 16 €
+p1: et sirop saveur hibiscus / Organic Saint James white Rum, passion fruit liqueur,
+p1: BIÈRES ET CIDRE Benjamin Kuentz - Fin de partie - Single Malt
+p1: grapefruit juice, pink guava drink, lychee purée and hibiscus flavour syrup 19 €
+p1: Alfred Giraud - Exploratory Range - Voyage
+p1: BEERS AND CIDER 30 €
+p1: Histoire éternelle 16 cl
+p1: 25 €
+p1: Écosse / Scotland
+p1: Tale As Old As Time
+p1: Highland Park 12 ans - Viking Honour - Orcades
+p1: Champagne Pierre Mignon Grande Réserve - brut, liqueur Italicus, 18 €
+p1: Bières pression / Draught Beers
+p1: nectars d’abricot et de pêche blanche, arôme de rose / Moët & Chandon Bowmore 15 ans - Islay Single malt Scotch Whisky
+p1: 1664® Premium 25 cl 18 €
+p1: 9 €
+p1: Champagne Pierre Mignon Grande Réserve - brut, bergamot liqueur, apricot
+p1: Chivas Regal 12 ans - Speyside
+p1: 1664® Premium 50 cl 18 €
+p1: and peach nectars, rose flavouring 14 €
+p1: Lagavulin 16 ans - Islay Single Malt Scotch Whisky
+p1: 21 €
+p1: Grimbergen d’Abbaye blonde 25 cl
+p1: 10 € Oban 14 ans
+p1: 21 €
+p1: Grimbergen d’Abbaye blonde 50 cl
+p1: Cocktails Signature sans alcool 15 €
+p1: The Macallan Double Cask - 12 ans - Speyside
+p1: 21 €
+p1: Non-Alcoholic Signature Cocktails
+p1: Royal Salute 21 ans - The Signature Blend - Chivas - Speyside
+p1: 33 cl 30 €
+p1: Bières bouteille / Bottled Beers
+p1: Cœur Pur 15 cl
+p1: 15 € Bunnahabhain 25 ans - Islay Single malt Scotch Whisky
+p1: Heineken 36 €
+p1: Princess in the Forest 12 €
+p1: Nectars de mangue et d’abricot, sirop de pêche blanche, crème Irlande/ Ireland
+p1: Desperados
+p1: 12 €
+p1: fouettée à l’extrait de spiruline, morceaux de fraises croustillants The Sexton Single malt Irish Whiskey
+p1: Corona Extra 18 €
+p1: Mango and apricot nectars, white peach syrup, whipped cream with spirulina 12 €
+p1: Japon / Japan
+p1: extract, crispy strawberry pieces Briarde Blanche de Seine-et-Marne
+p1: 13 €
+p1: The Hakushu 12 ans
+p1: 24 €
+p1: Guinness Draught 50 cl
+p1: Diamant d’Innocence 20 cl 15 € Nikka Coffey Malt Whisky
+p1: 15 € 24 €
+p1: Diamond in the rough
+p1: U.S.A
+p1: Thé au jasmin, arôme de fleur d’oranger, sirop d’orgeat, jus de citron Cidre / Cider 27,5 cl
+p1: Jack Daniel’s - Single Barrel Select
+p1: 18 €
+p1: jaune, Ginger Ale Delicate, feuilles de menthe / Jasmine tea, orange blossom La Mordue Original - Cidre aromatisé
+p1: 9 €
+p1: flavouring, orgeat syrup, lemon juice, Ginger Ale Delicate, mint leaves Maker’s Mark Bourbon
+p1: 18 €
+p1: Bulleit Rye Frontier Whiskey
+p1: 18 €
+p1: 19 cl APÉRITIFS
+p1: Fleur d’Atlantica 15 € Woodford Reserve - Double Oaked
+p1: 21 €
+p1: Coral Crown
+p1: Purée de litchi, sirop de sucre de canne, sirop bleu de fruit de la passion,
+p1: 6 cl
+p1: boisson au citron vert1 et Ginger Ale Delicate / Lychee puree, sugar cane Vermouth
+p1: drink1
+p1: and blue passion fruit syrup, lime and Ginger Ale Delicate La Quintinye - Vermouth Royal Rouge DIGESTIFS ET LIQUEURS
+p1: 18 €
+p1: 15 cl La Quintinye - Vermouth Royal Blanc
+p1: Flèche Pourpre 15 € 18 €
+p1: La Quintinye - Vermouth Royal Extra dry 4 cl
+p1: Crimson Arrow 18 € Cognacs
+p1: Jus de pomme, purée de mytilles, jus de citron jaune, sirop saveur
+p1: Carpano Antica Formula Courvoisier VSOP
+p1: caramel salé et fruits rouges / Apple juice, blackberry purée, lemon juice, 21 € 18 €
+p1: Courvoisier XO
+p1: salted caramel flavour syrup and red fruits 30 €
+p1: 6 cl
+p1: Bitter Rémy Martin Louis XIII - Cognac Grande Champagne
+p1: 300 €
+p1: Campari Bitter
+p1: 10 € Rémy Martin XO - Cognac Fine Champagne
+p1: 30 €
+p1: Aperol
+p1: COCKTAILS ICONIQUES 16 € AOC Cognac Borderies - Royal Banquet - Camus
+p1: 55 €
+p1: DU FLEUR DE LYS
+p1: 4 cl
+p1: Anisé 4 cl
+p1: ICONIC COCKTAILS OF THE FLEUR DE LYS Armagnac
+p1: Ricard - Pastis de Marseille
+p1: 16 € Château de Laubade - Bas Armagnac VSOP
+p1: 18 €
+p1: Absinthe Pernod
+p1: 21 €
+p1: 15 cl
+p1: Cité des Sacres Fleurie 25 € 4 cl
+p1: Calvados
+p1: Champagne Coronation
+p1: Champagne Pierre Mignon Grande Réserve - brut, liqueur de fleur de 6 cl Le Domfrontais de Christian Drouin
+p1: Gentiane 18 €
+p1: sureau - Fiorente, purée de litchis, boisson à la framboise, accompagné
+p1: Suze
+p1: de son biscuit rose de Reims / Champagne Pierre Mignon Grande Réserve - 16 €
+p1: 4 cl
+p1: Liqueurs
+p1: brut, elderflower liqueur - Fiorente, lychee purée, raspberry drink, served with pink
+p1: Porto 6 cl Amaretto Adriatico
+p1: biscuit from Reims 16 €
+p1: Graham’s - Six Grapes - Reserve Ruby Port Bailey’s The Original Irish Cream
+p1: 16 € 16 €
+p1: Royau-Thé Florale 15 cl
+p1: 15 € Chartreuse
+p1: 16 €
+p1: R o y a l G a r d e n T e a 6 cl
+p1: Xérès Drambuie
+p1: Th é p ét il l an t Bl å, s iro p sa v eur fleur de sureau, purée de litchis 16 €
+p1: et boisson à la framboise, accompagné de son biscuit rose de Reims DO Xérès Jerez Sherry - Tio Pepe - Palomino Fino - Vegan
+p1: 18 € Southern Comfort
+p1: 16 €
+p1: Bla Sparkling tea, elderflower flavoured syrup, lychee puré and, raspberry drink,
+p1: Génépi - Dolin
+p1: served with pink biscuit from Reims 16 €
+p1: SPIRITUEUX
+p1: Cointreau
+p1: 16 €
+p1: Queen Tonic 20 cl SPIRITS
+p1: 15 € Get 27
+p1: 16 €
+p1: sans alcool / alcool-free
+p1: Get 31
+p1: Tanqueray Alcohol free 0.0% alcool, Tonic saveur Méditerranéen, 16 €
+p1: concombre frais, jus de citron, grenade et romarin frais / Tanqueray 4 cl
+p1: Gins Limoncello Mamma Mia
+p1: 16 €
+p1: Alcohol free 0.0% alcool, Mediterranean flavour tonic, fresh cucumber,
+p1: France Pomme verte - Cambusier
+p1: lemon juice, fresh pomegranate and rosemary 16 €
+p1: G’Vine - Floraison
+p1: 18 € Maraschino Luxardo
+p1: 16 €
+p1: Citadelle
+p1: 15 € Sambuca
+p1: 16 €
+p1: Anaë Bio
+p1: 16 € Golden Eight - Poire Williams
+p1: 18 €
+p1: Ecosse / Scotland Grand Marnier Cuvée Louis-Alexandre
+p1: 16 €
+p1: Tanqueray N°Ten
+p1: 18 €
+p1: Grand Marnier Quintessence
+p1: 220 €
+p1: Tanqueray Alcohol free 0.0% alcool
+p1: 14 €
+p1: Hendrick’s
+p1: 18 €
+p1: 1 - Jus à base de concentré de fruit / Made from concentrated fruit juice
+p1: Japon / Japan
+p1: Roku Gin 6
+p1: Eau potable à votre disposition / Drinking water available 18 €
+p1: 62/21
+p1: -
+p1: yensiD©
+p1: Prix nets - Tax included
+p2: 11h00 01h00
+p2: HOR AIRES D ’O UVERT URE DE À
+p2: OPENING HOURS FROM 11.00 A.M. UNTIL 1.00 A.M.
+p2: COCKTAILS CLASSIQUES RECETTES BARISTA À PARTAGER
+p2: CLASSIC COCKTAILS BARISTA SPECIALS PERFECT FOR SHARING
+p2: Experience Champagne Café au lait, sirop de vanille, mousse de lait, Caviar Osciètre français 30 g,
+p2: 14 € 100 €
+p2: émiétté de speculoos, servi chaud ou froid
+p2: blinis et crème d’Isigny AOP
+p2: B e l li n i 16 cl
+p2: 22 € Coffee with milk, vanilla syrup, milk foam, French Ossetra caviar 30 g, blinis and Isigny PDO cream
+p2: C h a m p ag n e Pierre Mignon Grande Réserve brut, nectar de
+p2: crumbled speculoos, served hot or cold
+p2: pêche blanche / Champagne Pierre Mignon Grand réserve brut,
+p2: Charcuteries ibériques et pain figotte
+p2: peach nectar Café macchiato, sirop saveur caramel, mousse de lait 23 €
+p2: 14 € Iberian cured meats with sourdough bread
+p2: émietté de biscuit, servi chaud ou froid
+p2: 15 cl Jambon, lomo, chorizo et saucisson
+p2: Champagne Cocktail 22 € Coffee macchiato, caramel flavour syrup, milk foam,
+p2: Champagne Pierre Mignon Grande Réserve brut, cognac Ham, chorizo and sausage
+p2: crumbled biscuit, served hot or cold
+p2: Courvoisier VSOP, Angostura aromatic bitters, sucre roux
+p2: Fromages affinés et pain figotte
+p2: Champagne Pierre Mignon Grande réserve brut, cognac Courvoisier VSOP, Latte Cold Brew glacé / Cold Brew latte 28 €
+p2: 13 €
+p2: Angostura Bitter, brown sugar Lait, concentré de Cold Brew parfum café Matured cheeses with sourdough bread
+p2: Milk, Coffee flavoured cold brew concentrate Brie de Meaux AOP, Coulommiers, comté AOP
+p2: 15 cl
+p2: French 75 22 €
+p2: et chèvre Sainte-Maure de Tourraine AOP
+p2: Champagne Pierre Mignon Grande Réserve brut, gin G’Vine Chocolat, sirop saveur noisette, crème fouettée,
+p2: 14 € Brie de Meaux PDO, Coulommiers, comté PDO
+p2: Floraison, sirop de sucre de canne, jus de citron éclats d’amandes et de noisettes caramélisées,
+p2: and Sainte-Maure de Tourraine PDO goat’s cheese
+p2: Champagne Pierre Mignon Grande Réserve brut, G’Vine-Floraison gin, servi chaud ou froid / Chocolate, hazelnut flavoured syrup, whipped
+p2: cane sugar syrup, lemon juice cream, caramelised almond and hazelnut pieces, served hot or cold Charcuteries ibériques, fromages affinés et pain figotte
+p2: 30 €
+p2: 17 cl Iberian cured meats, mature cheeses with sourdough bread
+p2: Old Cuban 22 €
+p2: Champagne Pierre Mignon Grande Réserve brut, Rhum Flor de Caña Accompagné de chutney de mangue et confit d’oignons
+p2: Extra Seco 4 ans, Angostura aromatic bitters, boisson au citron vert1, EFFERVESCENTS SANS ALCOOL Served with mango chutney and onion confit
+p2: sirop de sucre de canne, feuilles de menthe / Champagne Pierre Mignon Cuvée
+p2: SPARKLING NON-ALCOHOLIC Légumes croquants à partager, sauce à la ciboulette
+p2: Grande Réserve brut, Flor de Cana Extra Seco 4 years old Rum, Angostura Bitter, 21 €
+p2: lime drink, cane sugar syrup, mint leaves Crisp raw vegetables with a chive sauce
+p2: 15 cl 75 cl
+p2: Trio de dips : Tapenade aux olives, crémeux au concombre
+p2: 21 €
+p2: Short Drinks Thé pétillant Blå - Bio / Sparkling tea - Blå - Organic et tartinade aux tomates séchées, accompagné de pain pita
+p2: 10 € 49 €
+p2: croustillant / Trio of dips : Olive tapenade, cucumber cream
+p2: 9 cl Nooh by La Coste - Effervescent Rosé - 0% alcool
+p2: Espresso Martini 20 € 13 € 60 €
+p2: Vodka Belvedere Organic - bio, liqueur de café - Fair, espresso Lavazza, and sun-dried tomato spread, served with crispy pita bread
+p2: Sparkling Rosé - 0% alcohol
+p2: sirop de sucre de canne / Organic Belvedere vodka, Fair - coffee liqueur,
+p2: Lavazza espresso, cane sugar syrup
+p2: 7 cl
+p2: Caïpirinha 20 € SNACKS
+p2: BIÈRE SANS ALCOOL
+p2: Cachaça Magnífica de Faria - Tradicional Ipê, morceaux de citron
+p2: vert frais, sucre roux / Magnífica de Faria - Tradicional Ipê cachaça ,
+p2: BEER NON-ALCOHOLIC
+p2: fresh lime, brown sugar
+p2: Salés / Savory
+p2: 8 cl
+p2: Dry Martini 20 € Bière 1664® 0,0% 33 cl
+p2: 8,5 € Focaccia, burrata, pastrami, pistache et roquette
+p2: Gin G’Vine Floraison, vermouth Royal - La Quintinye - extra dry, 26 €
+p2: Olive Verte / G’Vine Floraison gin, La Quintinye - extra dry - Royal vermouth, Focaccia, burrata, pastrami, pistachios and rocket
+p2: Green Olive
+p2: Rolls de homard, fraîcheur de crudités et sauce épicée
+p2: 35 €
+p2: Manhattan 8 cl BOISSONS FRAÎCHES / COLD DRINKS Lobster rolls, fresh raw vegetables and a spicy sauce
+p2: 20 €
+p2: Bulleit Rye Frontier whiskey, vermouth Royal - La Quintinye - rouge,
+p2: Taco à l’éffiloché de poulet, tartare de tomate,
+p2: Angostura aromatic bitters / Bulleit Rye Frontier whiskey, 25 €
+p2: 25 cl 33 cl
+p2: La Quintinye - red - Royal vermouth, Angostura aromatic Bitters purée d’avocat aux épices et coriandre, oignons crispy
+p2: Jus d’orange / Orange juice et crème fraîche d’Isigny AOP
+p2: 8 cl 11 €
+p2: Margarita 20 €
+p2: Taco with pulled chicken tomato tartare, spiced avocado purée
+p2: Tequila blanco El Espolón, Cointreau, boisson au citron vert1 Jus de pomme / Apple juice
+p2: 11 €
+p2: El Espolón blanco tequila, Cointreau, lime drink1 with coriander, crispy onions and Isigny AOP crème fraîche
+p2: Nectar de fraise / Strawberry flavour nectar
+p2: 11 €
+p2: 8 cl Les 2 “Croq’” toastés au comté AOP et à la dinde
+p2: Bourbon Old Fashioned 20 € 26 €
+p2: Nectar de poire / Pear flavour nectar
+p2: Maker’s Mark Bourbon, Angostura aromatic bitters, Perrier®, sucre 11 € Toasted turkey and Comté AOP crocs
+p2: Maker’s Mark Bourbon, Angostura aromatic Bitters, Perrier®, sugar
+p2: Nectar de fruit de la passion / Passion fruit flavour nectar
+p2: 11 € Cœur de saumon laqué, chutney de citron
+p2: 22 €
+p2: 9 cl
+p2: Cosmopolitan 20 € Nectar de mangue / Mango flavour nectar et condiment aux oignons, radis et ciboulette
+p2: 11 €
+p2: Vodka Belvedere Organic - bio, Cointreau, nectar de cranberry1, Glazed salmon fillet, lemon chutney and a condiment made
+p2: boisson au citron vert1 / Organic Belvedere vodka, Cointreau, cranberry Nectar de myrtille / Blueberry flavour nectar
+p2: 11 € with onions, radishes and chives
+p2: nectar1, lime drink1
+p2: Coca-Cola Original
+p2: 9 € Manchons de poulet caramelisés façon barbecue
+p2: 26 €
+p2: 9 cl
+p2: Negroni 20 € Coca-Cola Zéro Sucres / Sugar Free Barbecued caramelised chicken breasts
+p2: 9 €
+p2: Campari bitter, vermouth Royal - La Quintinye - rouge,
+p2: gin G’Vine Floraison / Cask Tales Campari, La Quintinye - red Sprite Chips Lay’s Gourmet 40 g
+p2: 9 € 6 €
+p2: - Royal vermouth, G’Vine Floraison gin Lay’s Gourmet Crisps
+p2: Fanta Orange
+p2: 9 €
+p2: M o c h a M a r t i n i 9 cl
+p2: 20 € FuzeTea Saveur Pêche / FuzeTea Peach Black Tea
+p2: Vod k a Be lv e de re O r g an i c, liq ueur saveur chocolat Royal, 9 €
+p2: Sucrés / Sweet
+p2: espresso Lavazza, lait demi-écremé / Organic Belvedere vodka, Kombucha Original - Bio / Organic kombucha original 9 €
+p2: royal chocolate flavour liqueur, Lavazza espresso, semi-skimmed milk Fondant au chocolat et crème anglaise
+p2: Kombucha parfum framboise-hibiscus - Bio 15 €
+p2: 9 €
+p2: Chocolate fondant with custard
+p2: Organic - raspberry-hibiscus flavour kombucha
+p2: Long Drinks Tartelette crème brûlée et orange confite
+p2: Ginger Beer Spicy (épicé) - Bio / Organic 15 €
+p2: 10 €
+p2: Crème brûlée and candied orange tartle
+p2: 20 cl
+p2: Moscow Mule 20 € Ginger Ale Delicate - Bio / Organic
+p2: Vodka Belvedere Organic, Ginger Beer épicé, boisson au citron vert1 10 €
+p2: Cake du moment / Cake of the moment
+p2: 13 €
+p2: Organic Belvedere vodka, Ginger Beer Spicy, lime drink1 Perrier®
+p2: 7 €
+p2: Crêpe tiède / A warm crêpe
+p2: 1 4 €
+p2: 20 cl Notre sélection de Tonics / Our selection of Tonic 20 cl
+p2: Bloody Mary 20 € 9 € Accompagnée de sauce au chocolat ou sauce caramel beurre salé
+p2: Vodka Belvedere Organic, jus de tomate et de citron,
+p2: Tonic Water Original bio, Tonic saveur Méditerranéen, Tonic
+p2: ou sucre parfumé à la vanille Bourbon / Served with your choice of:
+p2: Tabasco, sauce Worcestershire, sel au céleri / Organic Belvedere Vodka, saveur Fleur de sureau, Tonic Water Concombre bio, Soda Craft
+p2: tomato and lemon juices, Tabasco, Worcestershire sauce, celery salt chocolate sauce, salted caramel sauce or sugar flavoured with Bourbon vanilla
+p2: Pamplemousse bio / Organic Original Tonic Water, Mediterranean-flavoured
+p2: T o n i c , E l d e r fl o w e r - fl av o u r ed T onic, Organic Cucumber Tonic Water,
+p2: 20 cl Le cookie aux pépites de chocolat-praliné
+p2: Planter’s Punch 20 € 13 €
+p2: O r g a n ic G r a p e fr u i t C r a ft S o d a
+p2: Rhum Flor de Caña Extra Seco 4 ans et Flor de Caña 12 ans, The chocolate chip and praline biscuit
+p2: Angostura aromatic bitters, jus d’ananas1 et d’orange, sirop de grenadine
+p2: Le cookie aux pépites de chocolat-praliné
+p2: Flor de Caña Extra Seco 4 and Flor de Caña 12 year-old rum, 14 €
+p2: et son verre de lait
+p2: Angostura aromatic bitters, pineapple1 and orange juices, grenadine syrup
+p2: EAUX MINÉRALES / MINERAL WATER The chocolate chip and praline biscuit with a glass of milk
+p2: Hugo Spritz 22 cl
+p2: 20 €
+p2: Liqueur de fleur de sureau - Fiorente, DOC Prosecco Extra Dry, Crème glacée Grom® Chocolat ou Vanille
+p2: 11 €
+p2: Perrier®, morceaux de citron vert frais, feuilles de menthe Grom® Chocolate or Vanilla Ice Cream
+p2: Vittel® 50 cl 8 €
+p2: Fiorente - Elderflower liqueur, DOC Prosecco Extra Dry, Perrier®, fresh lime,
+p2: Sorbet Grom® Fraise
+p2: S.Pellegrino® 50 cl
+p2: mint leaves 9 € Grom® Strawberry Sorbet
+p2: 20 cl
+p2: Paloma 20 €
+p2: Tequila blanco El Espolón, boisson au citron vert1,
+p2: sirop d’agave, Soda Craft Pamplemousse et sel / El Espolón blanco tequila, BOISSONS CHAUDES
+p2: LES DÉLICES
+p2: lime drink1, agave syrup, grapefruit soda and salt
+p2: HOT DRINKS DES PRINCES ET PRINCESSES
+p2: PRINCES AND PRINCESSES’DELIGHTS
+p2: 1 - Jus à base de concentré de fruit / Made from concentrated fruit juice
+p2: Espresso 100% Arabica
+p2: 7 €
+p2: Café long 100% Arabica / Coffee
+p2: 7 €
+p2: VINS / WINE Croq toasté à la dinde et comté AOP
+p2: 13 €
+p2: Double Espresso 100% Arabica
+p2: 8 € Toasted turkey and PDO comté cheese croq
+p2: 15 cl 75 cl Espresso mono-origine Ethiopie - Kafa
+p2: 8 €
+p2: Single-Origin Ethiopia - Kafa Croq toasté à la dinde et comté AOP
+p2: et Chips maison
+p2: Vins Blancs / White Wine 19 €
+p2: Double Espresso mono-origine Ethiopie - Kafa
+p2: 9 € Toasted turkey and PDO comté cheese croq
+p2: AOP Sancerre - Cuvée du Connétable
+p2: 13 € 59 € Single-Origin Ethiopia - Kafa
+p2: & homemade crisps
+p2: Château de Sancerre - Sauvignon blanc
+p2: Café long mono-origine Ethiopie - Kafa
+p2: 8 € Chips maison / homemade crisps
+p2: Vin de France - Romorantin - Cuvée du Roy Single-Origin Ethiopia - Kafa Large coffee 8 €
+p2: 15 € 68 €
+p2: Domaine national de Chambord - Bio
+p2: Café au lait / Coffee with milk Missive Royale / A Regal Invitation 14 €
+p2: 11 €
+p2: Cuvée Disneyland® Paris - AOP La Clape
+p2: 10 € 45 €
+p2: Macchiato
+p2: Château L’Hospitalet - Bio - Demeter 11 € Le cookie chocolat-pistaches et amandes 13 €
+p2: Cappuccino caramélisées / Chocolate, pistachio
+p2: AOC Alsace - Gewurztraminer Vendange 11 €
+p2: 19 € 86 € and caramelised almond cookie
+p2: Tardive - Famille Hugel
+p2: Mocaccino
+p2: 12 €
+p2: AOC Chablis 1er Cru - Côte de Léchet Le cookie chocolat-pistaches et amandes 14 €
+p2: 15 € 68 € Collection Chocolat Chaud Mix & Enjoy
+p2: 11 € caramélisées et son verre de lait
+p2: La Chablisienne
+p2: Chocolat noir ou chocolat au lait et éclats de caramel
+p2: Chocolate, pistachio and caramelised
+p2: beurre salé ou chocolat au lait “surprise”/ Dark or milk chocolate
+p2: almond cookie served with a glass of milk
+p2: Red Wine with salted butter caramel shards, or “surprise” milk chocolate
+p2: Vins Rouges /
+p2: Le cookie tout chocolat 13 €
+p2: AOC Givry 1er Cru - La Grande Berge Chocolat Viennois / Viennese chocolate
+p2: 15 € 68 € 11 €
+p2: Domaine Goubard Chocolate cookie
+p2: Espresso décaféiné / Decaffeinated espresso
+p2: 7 €
+p2: AOC Saint-Emilion Grand Cru
+p2: 17 € 77 € Le cookie tout chocolat 14 €
+p2: Double espresso décaféiné / Double espresso decaffeinated
+p2: Château Capet-Guillier 8 € et son verre de lait / Chocolate cookie
+p2: Café long décaféiné / Decaffeinated coffee served with a glass of milk
+p2: AOC Cheverny - Château de Chambord 7 €
+p2: 11 € 48 €
+p2: Pinot Noir - Bio
+p2: Café décaféiné au lait / Decaffeinated coffee with milk
+p2: 8 €
+p2: Eau potable à votre disposition / Drinking water available.
+p2: AOC Châteauneuf-du-Pape Notre sélection de thés et infusions Betjeman & Barton
+p2: 17 € 77 € 8 €
+p2: L’Oratoire des Papes Our selection of Betjeman & Barton teas
+p2: Un recueil d’informations sur la présence d’allergènes dans nos plats
+p2: Cuvée Disneyland® Paris - AOP La Clape
+p2: 10 € 45 € Verre de lait, chaud ou froid – Glass of hot or cold milk
+p2: 6 € est disponible, n’hésitez pas à vous signaler et à le demander à l’un
+p2: Château L’Hospitalet - Bio - Demeter
+p2: de nos Cast Members.
+p2: 62/21
+p2: A list of the allergens present in our dishes is available upon request with any of our
+p2: Toutes nos recettes de boissons chaudes peuvent être réalisées
+p2: Vins Rosés / Rosé Wine Cast Members; please make a Cast Member aware of any allergies you may have. -
+p2: avec une boisson végétale en remplacement du lait yensiD©
+p2: All our hot drink recipes can be made with plant-based drinks as a substitute for milk
+p2: AOC Côtes de Provence - Rose et Or
+p2: 13 € 59 €
+p2: Château Minuty Prix nets - Tax included

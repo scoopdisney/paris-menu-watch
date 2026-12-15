@@ -1,111 +1,94 @@
+p1: B U F F E T À V O L O N T É
+p1: ALL-YOU-can-EAT BUFFET
 p1: Réservation fortement conseillée à la conciergerie ou sur l’application Disneyland® Paris
 p1: Reservation recommended at the concierge desk or on the Disneyland® Paris application
 p1: Dîner de 18h00 à 22h30 / Dinner 6:00 pm to 10:30 pm
-p1: B U F F E T À V O L O N T É
-p1: ALL-YOU-can-EAT BUFFET
 p1: Adulte
-p1: 40€
+p1: 40 €
+p1: Avec Boisson fraîche Eau minérale
+p1: 25 cl ou 50 cl
 p1: Adult
-p1: Avec
-p1: Boisson fraîche ou Eau minérale
-p1: 25 cl 50 cl
-p1: Excepté le 24 et 31 décembre.
-p1: With a Cold drink 25 cl or a Mineral water 50 cl
-p1: Except on December 24th and 31st.
-p1: Enfant
-p1: Kids’
-p1: Vittel® Jus d’orange ou de pomme Lait
-p1: 33 cl ou 25 cl ou 20 cl 22€
+p1: With a Cold Drink Mineral Water
+p1: 25 cl or a 50 cl
+p1: BUFFET ADULTE : boisson au choix ADULT BUFFET: choice of a Drink
+p1: /
+p1: 33 cl 25 cl 25 cl 50 cl
+p1: Enfant 22 €
+p1: Vittel® Jus d’orange ou de pomme
+p1: 33 cl ou 25 cl
+p1: Kids Lait
+p1: ou 20 cl
+p1: Autre boisson fraîche 25 cl sur demande et remplacement
 p1: pour enfants âgés de 3 à 11 ans
-p1: for children ages 3 to 11
-p1: Autre boisson fraîche 25 cl sur demande et en remplacement du produit proposé
-p1: Excepté le 24 et 31 décembre.
-p1: Except on December 24th and 31st. Vittel® Orange or Apple juice Milk
+p1: for children ages 3 to 11 du produit proposé
+p1: Vittel® Orange or apple juice Milk
 p1: 33 cl or 25 cl or 20 cl
-p1: A different cold drink 25 cl may replace similar item on request
+p1: Other Cold drink 25 cl may replace similar item on request
+p1: del prodotto proposto
+p1: SÉLECTION DE BOISSONS
+p1: / SELECTION OF DRINKS
 p1: BIÈRE PRESSION BOISSONS FRAÎCHES
 p1: Draught beer Cold drinks
 p1: 25 cl 50 cl 25 cl 33 cl
-p1: 1664® Premium ..................................................5,5€ ......................8,5€
-p1: Coca-Cola ORIGINAL ..................................................................5€
-p1: Coca-Cola ZÉRO SUCRES .........................................................5€
+p1: 1664® Premium .....................................................................................5,5€ ........8,5€
+p1: Coca-Cola Original ...........................................................................................5€
+p1: Coca-Cola Zéro Sucres .................................................................................5€
 p1: VINS
-p1: Coca-Cola Cherry ..........................................................................5€
-p1: Wine 75 cl Fanta Orange, Sprite .....................................................5€
-p1: Blanc / White FuzeTea Pêche Intense / Peach Black Tea ..............5€
-p1: IGP Pays d’Oc - Naturalys - Gérard Bertrand
-p1: JUS DE FRUITS
-p1: Chardonnay - Bio ............................................................................30€
-p1: Fruit juices
-p1: Rosé 25 cl
-p1: AOP Côtes de Provence - Minuty - Prestige ..........................33€
-p1: Jus d’orange ou de pomme / Orange or Apple juice ..........4,3€
+p1: Wine 75 cl
+p1: Coca-Cola Cherry ................................................................................................5€
+p1: Blanc / White Fanta Orange, Sprite .................................................................5€
+p1: IGP Pays d’Oc - Naturalys - Gérard Bertrand - Chardonnay - Bio 30€ FuzeTea Saveur Pêche / Peach Black Tea. .........5€
+p1: Rosé / Rosé
+p1: AOP Côtes de Provence - Minuty - Prestige ................................................33€ EAUX MINÉRALES
 p1: Rouge / Red
-p1: IGP Pays d’Oc - Naturalys - Gérard Bertrand
-p1: EAUX MINÉRALES
-p1: 62/30
-p1: Merlot - Bio .......................................................................................30€
 p1: Mineral water
 p1: 50 cl
-p1: -
-p1: yensiD©
-p1: 1/4 DE BOUTEILLE 1/4 of Bottle Vittel® .................................................................................................3,8€
-p1: 18,7 cl
-p1: Blanc / White IGP Pays d’Oc - Gio blanc .............................8€ S.Pellegrino® ....................................................................................4€
-p1: Rosé IGP Pays d’Oc - Gris blanc ............................8€
-p1: Rouge / Red IGP Pays d’Oc - Gio rouge ............................8€
-p1: C é l é
-p1: b r e z
-p1: v o t r e
-p1: V I N S A U P I C H E T A N N
-p1: W i n e j u g e n n o IV E R
-p1: 50 cl t r e c S A I R
-p1: o m p a E
-p1: v g n i e
-p1: o t r e d e t c o m
-p1: B la n c / W h i t e I G P P a y s d ’ O c - S a u v i g n o n b l a n c . . . . . . . . . . . . . . . . 2 1 € e s s e m a n
-p1: r t d ’ a d ez
-p1: e n n n i v e
-p1: d é b u r s a ir e
-p1: R o s é I G P M é d i t e r ra n é e - B r i s e M a r i n e . . . . . . . . . . . . . . . 2 1 € t d e
-p1: r e p a s
-p1: !
-p1: C e l e
-p1: Rouge / Red IGP Pays d’Oc - Merlot ...................................21€ b r a t e
-p1: y o u r B
-p1: D o n I R T H D
-p1: ’ t f o r g A Y w
-p1: e t t o o i t h u s .
-p1: y o r d e r
-p1: u r b i r t
-p1: h d a y d
-p1: e s s e r
-p1: t b e f o
-p1: r e y o u
-p1: D e s s r m e al
-p1: e r t à !
+p1: IGP Pays d’Oc - Naturalys - Gérard Bertrand - Merlot - Bio ...........30€
+p1: Vittel® ................................................................................................................................3,8€
+p1: S.Pellegrino® ..............................................................................................................4€
+p1: C é l
+p1: é b r e z v
+p1: o t r e A N E a u p o t a b l e à d i s p o s i t i o n - P r i x n e t s
+p1: N I V E R
+p1: e n n o S A I R E
+p1: t r e c o m U n r e c u e i l d ’ i n f o r m a t i o n s s u r l a p r é s e n c e d ’ a l le r g è n e s
+p1: p a g n i
+p1: e e t c o m
+p1: v o t r e d m a n dez d a n s n o s p l a t s e s t d i s p o n i b l e , n ’ h é s i t e z p a s à v o u s s i g n a ler
+p1: e s s e r t
+p1: d ’ a n n iv
+p1: e e r s a ir e e t à l e d e m a n d e r à l ’ u n d e n o s C a s t M e m b e r s .
+p1: n d é b u 62/21
+p1: t d e r e p
+p1: a s ! L e p r i x d u b u ff e t s e r a f a c t u r é à t o u t e p e r s o n n e
+p1: C e l i n s t a l l é e e n s a l l e .
+p1: e b r a t e y -
+p1: o u r B I R
+p1: D T H D A Y yensiD©
+p1: o n ’t f o r g w ith u s .
+p1: e t t o o r D r i n k i n g w a t e r a v a i l a b l e - T a x i n c l u d e d
+p1: d e r y o u
+p1: b ir t h d a y r
+p1: d e s s e r t A l i s t o f t h e a l l e r g e n s p r e s e n t i n o u r d is h e s i s a v a i l a b le
+p1: b e f o r e
+p1: y o u r m e
+p1: a l ! u p o n r e q u e s t w i t h a n y o f o u r C a s t M e m b e r s ; p l e a s e m a k e
+p1: D e s
+p1: s e r t à
+p1: p a r t i r a C a s t M e m b e r a w a r e o f a n y a l le r g i e s y o u m a y h a v e .
+p1: d e 2 p
+p1: D e s s e r t e r s o n n
+p1: t o s h a r e s T h e p r i c e o f t h e b u ff e t w i l l b e c h a r g e d to a n y p e r so n
+p1: e f o r 2 2
+p1: o r m o r e 5 €
+p1: p e o p l e se a t e d in t h e re s t a u r a n t .
+p1: D e s
+p1: s e r t à
 p1: p a r t i r
-p1: D e d e 2
-p1: s s e r t p e r s
-p1: t o s h a o n n e s
-p1: r e f o r
-p1: 2 o r m 2 5
-p1: o r e p e €
-p1: D e s s o p l e
-p1: e r t à
-p1: p a r t i
-p1: D r d e 6
-p1: e s s e r t p e r s
-p1: t o s h a o n n e
-p1: r e f o r s
-p1: 6 o r m 4 5
-p1: o r e p €
-p1: e o p l e
-p1: Consultez le menu Eau potable à disposition - Prix nets
-p1: Check out our menu Un recueil d’information sur la présence d’allergènes dans nos plats est disponible,
-p1: n’hésitez pas à vous signaler et à le demander à l’un de nos Cast Members.
-p1: Le prix du buffet sera facturé à toute personne installée en salle.
-p1: Drinking water available - Tax included
-p1: A list of the allergens present in our dishes is available upon request with any of
-p1: our Cast Members; please make a Cast Member aware of any allergies you may have.
-p1: The price of the buffet will be charged to any person seated in the restaurant.
+p1: d e 6 p
+p1: D e s s e r e r s o n n
+p1: t t o s h a e s
+p1: r e f o r 6
+p1: o r m o r 4 5 €
+p1: e p e o p l
+p1: e

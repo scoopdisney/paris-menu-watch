@@ -1,351 +1,326 @@
-p1: Partez à la découverte de l'ambiance Country grâce
-p1: à nos cocktails signature sur le thème du Far-West !
-p1: Get a taste of country & western with these
-p1: signature cocktails inspired by the Far West.
-p2: Cocktails sans alcool
-p2: Cocktails Non-Alcoholic Cocktails
-p2: Molly Brown .......................................................................................................................................................12,5€
-p2: Down The Road ............................................................................................................................................ 9,5€
-p2: Bourbon Buffalo Trace, liqueur Amaretto Disaronno,
-p2: Purée d'ananas, jus de pomme1, sirops d'orgeat et saveur hibiscus,
-p2: nectar de cranberry1 et sirop de cerise
-p2: infusion de camomille, myrtilles
-p2: Buffalo Trace Bourbon, Amaretto Disaronno liqueur,
-p2: juice1,
-p2: cranberry nectar1 and cherry syrup Pineapple purée, apple orgeat and hibiscus flavoured syrups,
-p2: chamomile herbal tea and blueberries
-p2: Sierra Sunset
-p2: ....................................................................................................................................................12,5€
-p2: Twilight Breeze
-p2: .................................................................................................................................................9,5€
-p2: Vodka Smirnoff N°21 Red, crème de pêches de vigne,
-p2: nectar de cranberry1 et coulis de fraise Nectar de poire, pur jus de pomme, purée d'ananas et sirop saveur
-p2: caramel
-p2: Smirnoff Red N°21 vodka, peach liqueur, cranberry nectar1
-p2: and strawberry coulis Pear nectar, apple juice, pineapple purée and caramel flavour syrup
-p2: Raspberry Can-can ..............................................................................................................................12,5€ Fruitin' Tootin' Juice
-p2: ..............................................................................................................................9,5€
-p2: Vodka Skyy Infusions aromatisée framboise, nectar de cranberry1,
-p2: Jus de pomme1 et d'ananas1, purée de mangues et sirop saveur
-p2: boisson au citron vert1, sirop d'orgeat et Sprite
-p2: châtaigne
-p2: Skyy Infusions Raspberry flavoured vodka, cranberry nectar1,
-p2: Apple and pineapple juices1, mango purée and chesnut flavour syrup
-p2: lime drink1, orgeat syrup and Sprite
-p2: Rio Bravo
-p2: .....................................................................................................................................................................12,5€
-p2: Whiskey Bushmills The Original, liqueur Amaretto Disaronno,
-p2: jus de pomme1, boisson au citron vert1, purée de bananes
-p2: et sirop de fraise
-p2: Bushmills The Original whiskey, Amaretto Disaronno liqueur,
-p2: apple juice1, lime drink1, banana purée and strawberry syrup
-p2: Cherry chérie ....................................................................................................................................................12,5€
-p2: Vodka Smirnoff N°21 Red, liqueur Maraschino Luxardo,
-p2: nectar de cranberry1, boisson au citron vert1, sirop de cerise
-p2: et bitters à la cerise
-p2: Smirnoff N°21 Red vodka, Luxardo Maraschino liqueur,
-p2: cranberry nectar1, lime drink1, cherry syrup and cherry bitter
-p2: 1 - jus à base de concentré de fruit / made from concentrated fruit juice
-p3: Cocktail chaud
-p3: Cocktails
-p3: Hot Cocktail
-p3: Piña Colada.....................................................10€ Mojito ......................................................................10€
-p3: Rhum blanc Saint James, Rhum blanc Trois Rivières,
-p3: Irish Coffee ........................................................................................................................................................................10€
-p3: jus d'ananas1 et purée Angostura aromatic bitters,
-p3: Whiskey Bushmills The Original, café Lavazza, sirop de sucre
-p3: de noix de coco feuilles de menthe fraîche,
-p3: de canne et crème fouettée
-p3: sirop de sucre de canne,
-p3: Saint James white rum,
-p3: morceau de citron vert et Perrier® Bushmills The Original whiskey, Lavazza coffee, cane syrup
-p3: pineapple juice1
-p3: and whipped cream
-p3: and coconut purée Trois Rivières white rum,
-p3: Angostura aromatic bitters,
-p3: Aperol Spritz................................................10€ fresh mint, cane syrup,
-p3: Aperol, DOC Prosecco lime and Perrier®
-p3: Extra Dry, tranche d'orange
-p3: et Perrier® Espresso Martini 10€
-p3: ..................................
-p3: Bières et Cidre
-p3: Vodka Smirnoff N°21 Red,
-p3: Aperol,DOC Prosecco Extra Dry,
-p3: liqueur de café - Fair,
-p3: orange slice and Perrier® Beers and Cider
-p3: sirop de sucre de canne
-p3: et espresso Lavazza
-p3: Long Island Ice Tea ......................... 10€
-p3: Smirnoff N°21 Red vodka, PRESSION DRAUGHT 25 cl 50 cl
-p3: Tequila José Cuervo, rhum blanc
-p3: Fair - coffee liqueur, cane syrup
-p3: 1664® Premium 5,5€ 8,5€
-p3: Trois Rivières, vodka Smirnoff ............................................................................................................. ..........................................
-p3: and Lavazza espresso
-p3: Guinness Stout 6,5€ 9,5€
-p3: N°21 Red, gin Gordon's London .............................................................................................................. ..........................................
-p3: Brooklyn IPA 6€ 9€
-p3: Dry, liqueur de triple sec, jus ...................................................................................................................... ................................................
-p3: de citron jaune et Coca-Cola
-p3: Original 1664® Premium 50 cl & Chips Lay’s® 10€
-p3: .............................................................................
-p3: 1664® Premium with crisps Lay's®
-p3: José Cuervo tequila, Trois Rivières
-p3: white rum, Smirnoff N°21 Red
-p3: vodka, Gordon's London Dry gin,
-p3: 33 cl
-p3: BOUTEILLE BOTTLE
-p3: triple sec liqueur, lemon juice
-p3: and Coca-Cola Original Grimbergen d’Abbaye blanche 7€
-p3: .................................................................................................................
-p3: Grimbergen d’Abbaye rouge 7€
-p3: ......................................................................................................................
-p3: Bud®................................................................................................................................................................................................ 7,5€
-p3: Champagnes
-p3: 15 cl 75 cl Desperados 7,5€
-p3: ........................................................................................................................................................................
-p3: Edition Spéciale Corona Extra 7,5€
-p3: & Effervescent .....................................................................................................................................................................
-p3: Disneyland® Paris - Pierre Heineken 6,5€
-p3: .................................................................................................................................................................................
-p3: Champagnes Mignon Grande Réserve - brut 77€ Gallia Nouveau Western West coast IPA 7€
-p3: .. ...................................................................................
-p3: Moët & Chandon Brooklyn Special Effects (Sans alcool / Non-Alcoholic) 6€
-p3: ........................................
-p3: & Sparkling
-p3: Impérial- brut 77€
-p3: .................................................
-p3: CIDRE CIDER 27,5 cl
-p3: Wine
-p3: ITALIE
-p3: La Mordue Original - Cidre aromatisé / Flavoured cider 7€
-p3: .........................................
-p3: Italie : DOC Prosecco
-p3: Extra Dry 6,5€ 30€
-p3: ......................................... ..........
-p3: 1 - jus à base de concentré de fruit / made from concentrated fruit juice
-p4: Apéritifs
-p4: Aperitives
-p4: 6 cl 6 cl
-p4: Dolin - Vermouth
-p4: Aperol 6,5€
-p4: ......................................................................... de Chambéry Blanc 6,5€
-p4: ................................
-p4: Ricard 4 cl
-p4: Dolin- Vermouth Digestifs 4 cl
-p4: Pastis de Marseille 6,5€
-p4: ................................. de Chambéry Rouge 6,5€
-p4: ............................
-p4: Amaretto Disaronno 7,5€
-p4: & Liqueurs ...............................
-p4: Malibu 7,5€
-p4: ...........................................................................
-p4: Get 27 7,5€
-p4: Digestives ...........................................................................
-p4: Bailey's The Original
-p4: Spiritueux Whiskeys Irish Cream 8,5€
-p4: & Liqueurs .........................................................
-p4: COGNAC
-p4: Spirits
-p4: Courvoisier VS 6,5€
-p4: ................................................
-p4: Dégustation
-p4: de 4 whiskeys (4x2 cl) .................16€
-p4: GINS 4 cl Elijah Craigh Small Batch, High
-p4: West Bourbon, Bulleit Bourbon Vins Wine
-p4: Gordon's London dry 8,5€
-p4: .....................
-p4: Frontier Whiskey, Buffalo Trace
-p4: Tanqueray N°Ten 8,5€
-p4: ...................................
-p4: 4 cl
-p4: AMÉRICAINS AMERICAN
-p4: 4 cl 15 cl 75 cl
-p4: VODKAS VINS BLANCS / WHITE WINE
-p4: Buffalo Trace Bourbon 6,5€
-p4: ...............
-p4: Smirnoff N°21 Red 6,5€ Bulleit Bourbon IGP Pays d’Oc - Naturalys - Gérard Bertrand................... 7€.................30€
-p4: ..............................
-p4: Belvedere Organic - Bio 7,5€ Frontier whiskey 7,5€ Chardonnay - Bio
-p4: ............. ......................................
-p4: Skyy Infusions aromatisée Bulleit Rye
-p4: AOC Bourgogne aligoté - La Chablisienne ...................... 8,5€.............38€
-p4: framboise 7,5€ Frontier whiskey 8,5€
-p4: ........................................................... ......................................
-p4: Jack Daniel’s Tenessee Cuvée Disneyland® Paris - AOP La Clape ........................ 7,5€..............38€
-p4: RHUMS - CACHAÇA Honey (liqueur) 6,5€ Château L’Hospitalet - Bio - Demeter
-p4: .......................................
-p4: RUMS - CACHACA 4 cl Jack Daniel’s Old No. 7 9€
-p4: ............... AOC Sainte-Croix-du-Mont - Château des Arroucats .... 6,5€.............30€
-p4: High West Bourbon 9,5€
-p4: Rhum blanc Trois Rivières 7,5€ .......................... vin liquoreux
-p4: ......
-p4: Elijah Craigh Small Batch 8,5€
-p4: Saint James Impérial ..........
-p4: Rhum blanc agricole 4 cl
-p4: ÉCOSSAIS SCOTTISH
-p4: VINS ROUGES / RED WINE
-p4: AOC Martinique 6,5€
-p4: ...................................
-p4: Scotch Blended
-p4: Angostura 5 ans 8,5€ IGP Pays d’Oc - Naturalys - Gérard Bertrand................... 6,5€.............30€
-p4: ......................................
-p4: Johnnie Walker Red Label 8,5€
-p4: Magnifica de Faria ...... Merlot - Bio
-p4: Black Bottle 7,5€
-p4: Tradicional Ipê 8,5€ .................................................. AOC Côtes du Rhône - Esprit - Brotte ............................. 6,5€..............30€
-p4: ...........................................
-p4: Scotch Malts
-p4: Cuvée Disneyland® Paris - AOP La Clape ........................ 7,5€..............33€
-p4: Glenfiddich 12 Triple
-p4: 4 cl Château L’Hospitalet - Bio - Demeter
-p4: TEQUILA
-p4: Oak Twelve 8,5€
-p4: ......................................................
-p4: José Cuervo Silver 7,5€
-p4: ............................. 4 cl
-p4: IRLANDAIS IRISH VIN ROSÉ / ROSÉ WINE
-p4: Bushmills The Original 8,5€ IGP Pays d’Oc - Gris Blanc .................................................. 6,5€.............30€
-p4: ..................
-p5: Boissons sans alcool
-p5: Non-alcoholic drinks
-p5: Boissons chaudes
-p5: Hot Drinks
-p5: 15 cl 75 cl
-p5: EFFERVESCENT SANS ALCOOL NON-ALCOHOLIC SPARKLING
-p5: Nooh by La Coste - Effervescent Rosé - 0% alcool 10€.....45€
-p5: .............................................. Espresso 100% Arabica 3,5€
-p5: ...................................................................................................................................
-p5: Nooh by La Coste - Sparkling Rosé - 0% alcohol
-p5: Double espresso 100% Arabica 4€
-p5: .........................................................................................................
-p5: Café 100% Arabica Coffee 3,8€
-p5: .........................................................................................................................
-p5: BIÈRE SANS ALCOOL NON-ALCOHOLIC BEER 33 cl
-p5: Café au lait Coffee with milk 4,2€
-p5: ....................................................................................................................
-p5: Brooklyn Special Effects 6€ Décaféiné Decaffeinated 3,3€
-p5: .............................................. ............................................................................................................. ...............................................................................................................................
-p5: Cappuccino 4,2€
-p5: .........................................................................................................................................................................
-p5: Café viennois Vienna coffee 4,2€
-p5: .....................................................................................................................
-p5: Boissons fraîches Cold Drinks
-p5: Chocolat chaud Hot chocolate 4,4€
-p5: .............................................................................................................
-p5: Chocolat viennois Vienna hot chocolate 4,8€
-p5: ..............................................................................
-p5: 25 cl 33 cl
-p5: Coca-Cola ORIGINAL 5€ Thé, Infusion Tea, herbal tea 3,8€
-p5: ......................................................................................................................................................................... ....................................................................................................................
-p5: C o c a - C o la ZÉ R O S U C R E S 5 €
-p5: ... .... .... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-p5: Lait demi-écrémé Semi-skimmed milk 20 cl..................................................................... 3,5€
-p5: Fa n t a O ra n g e S A N S S U C R E S 5 €
-p5: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-p5: Sprite SANS SUCRES 5€
-p5: ...........................................................................................................................................................................
-p5: TROPICO Original 5€
-p5: ................................................................................................................................................
-p5: FuzeTea Pêche Intense 5€
-p5: ...................................................................................................................................................................
-p5: Peach Black Tea
-p5: Tonic 4€
-p5: 20 cl............................................................................................................................................................................
-p5: Perrier® 3,8€
-p5: ..............................................................................................................................................................................................................
-p5: 25 cl 50 cl
-p5: GRANITÉ SLUSH
-p5: Disponible selon la saison
-p5: Parfum pomme ou fraise 3,5€ 6€
-p5: ............................................................................................................................... ............
-p5: Apple or strawberry flavours
-p5: 25 cl
-p5: JUS DE FRUITS & NECTAR FRUIT JUICES & NECTAR
-p5: Jus d'orange ou pomme / Orange or apple juice 4,3€
-p5: ......................................................................
-p5: Nectar 3,8€
-p5: ...............................................................................................................................................................................................................
-p5: 50 cl
-p5: EAUX MINÉRALES MINERAL WATERS
-p5: Vittel® 3,8€
-p5: ...................................................................................................................................................................................................................
-p5: S.Pellegrino 4€
-p5: ......................................................................................................................................................................................................
-p6: Snacks Chauds Hot Snacks
-p6: SUR LE POUCE QUICK BITES
-p6: Doritos® avec sauce salsa ou sauce au cheddar fondu 6€
-p6: ................
-p6: Avec garniture au choix : Doritos® with salsa sauce or melted cheddar sauce
-p6: Garnitures : Doritos® et sauce salsa Chips Lay’s® 4,3€
-p6: .....................................................................................................................................................
-p6: ou sauce au cheddar fondu ou Chips Lay’s® ou salade fraîcheur ....... 6€ Lay’s® crisps
-p6: Side dishes : Doritos® and salsa sauce or melted cheddar sauce
-p6: Salade fraîcheur 3,3€
-p6: or Lay’s® crisps or side salad ....................................................................................................................................
-p6: Side salad
-p6: Burritos au chili con carne, oignons, poivrons, crème aigre
-p6: et cheddar épicé ................................................................................... 11€
-p6: Burritos with chili con carne, onions, bell peppers, sour cream Desserts
-p6: and spicy cheddar
-p6: Travers de porc ..................................................................................... 14€
-p6: Salade de fruits / Fruit salad 4€
-p6: Pork ribs .................................................................................................................
-p6: Mousse aux deux chocolats et madeleine 5€
-p6: ......................................................................
-p6: Manchons de poulet et sauce barbecue .......................................... 11€
-p6: Two-chocolate mousse and madeleine
-p6: Chicken drumsticks and barbecue sauce
-p6: Brownie sauce chocolat et crème fouettée2 5€
-p6: Bouchées de poulet croustillantes .................................................. 10€ ..................................................................
-p6: Brownie with chocolate sauce and whipped cream2
-p6: Crispy chicken bites
-p6: Crème glacée Chocolat 7€
-p6: .............................................................................................................
-p6: Chocolate ice cream
-p6: À PARTAGER PERFECT FOR SHARING
-p6: Assiette Texane .................................17€ Planche à partager ......................16€ Sorbet Mangue ou Fraise 7€
-p6: .......................................................................................................
-p6: Manchons de poulet, chili con carne, Jambon sec, chorizo, saucisson sec,
-p6: Mango or strawberry sorbet
-p6: travers de porc sauce barbecue, épis emmental, Cantal, rillettes de
-p6: de maîs, pain de maîs, bouchées de volaille, guacamole, Doritos® , Glace Mickey - Saveur vanille 4,5€
-p6: ................................................................................................................
-p6: poulet, Doritos® avec sauce au sauce salsa et sauce au cheddar
-p6: Mickey ice cream bar - Vanilla flavour
-p6: cheddar fondu fondu
-p6: Texan Platter Platter to Share
-p6: Chicken drumsticks, chili con carne, Dry ham, chorizo, dried sausage,
-p6: Mini beignets Mickey2 / Mickey mini beignets2 ......................................6€
-p6: pork ribs, ears of corn and corn emmental cheese, Cantal cheese,
-p6: Beignets sucrés, sauce chocolat et crème fouettée
-p6: bread, chicken nuggets, Doritos® chicken rillettes, guacamole,
-p6: with melted cheddar sauce Doritos® with salsa and melted Beignet with sugar, chocolate sauce and whipped cream
-p6: cheddar sauce
-p6: Assiette Tex-Mex ............................17€ Tortillas au chorizo à l'espagnol
-p6: 2 galettes de blé, boulette Cubes d'omelette de pomme de
-p6: de bœuf à la sauce tomate, terre additonnés de poivrons, de
-p6: filet de volaille au curry, cheddar, d'emmental, de bacon,
-p6: 2 - produit décongelé / defrosted product
-p6: oignons et poivrons, sauce d'oignons et de chorizo
-p6: Veggie = végétarien
-p6: au cheddar épicé, guacamole,
-p6: Spanish-style chorizo Tortillas
-p6: crème aigre et sauce salsa
-p6: Potato omelette cubes with Prix nets / Un recueil d’information sur la présence d’allergènes dans nos plats est
-p6: peppers, cheddar cheese, disponible, n’hésitez pas à vous signaler et à le demander à l’un de nos Cast Members
-p6: Tex-Mex Platter
-p6: emmental cheese, bacon, onions, Eau potable à votre disposition
-p6: 2 wheat crepes, beef meatball
-p6: and chorizo
-p6: with tomato sauce, Tex Mex
-p6: Tax included / A list of the allergens present in our dishes is available upon request
-p6: chicken fillet, onions and peppers, 3 pièces 3 pieces ..................... 9€
-p6: with any of our Cast Members, please make a Cast Member aware of any allergies
-p6: spicy cheddar sauce, guacamole,
-p6: 9 pièces 9 pieces ................... 12€
-p6: you may have / Drinking water available
-p6: sour cream and salsa sauce
-p6: 13 pièces 13 pieces ....................15€
-p7: DISNEYLAND® PARIS
-p7: ©Disney - 2025
+p1: Cocktails Classiques Cocktail chaud
+p1: OOOffffff rrreee
+p1: Piña Colada 18 cl 10€
+p1: ........................................................
+p1: Irish Coffee 18 cl 10€
+p1: ...............................................
+p1: Rhum Saint James Impérial blanc, jus d’ananas1
+p1: Bushmills The Original Irish Whiskey, café Lavazza,
+p1: et purée de noix de coco
+p1: sirop de sucre de canne et crème fouettée
+p1: Saint James Impérial white rum, pineapple1 juice
+p1: Bushmills The Original Irish Whiskey,
+p1: and coconut purée
+p1: Lavazza coffee, cane syrup and whipped cream
+p1: Aperol Spritz 15 cl 10€
+p1: .....................................................
+p1: Cocktails Bières et cidre
+p1: Aperol, DOC Prosecco Extra Dry, tranche
+p1: d’orange et Perrier®
+p1: Silver Dust
+p1: Brise Intrépide / 20 cl 12,5€
+p1: ....... Aperol,DOC Prosecco Extra Dry,
+p1: PRESSION 25 cl 50 cl
+p1: orange slice and Perrier®
+p1: Gin Gordon’s London dry, liqueur fl eur de sureau
+p1: 1664® Premium 5,5€ 8,5€
+p1: Fiorente, sirop saveur concombre, citron jaune, ................................ .....
+p1: Perrier®, concombre Long Island Ice Tea 16 cl 10€
+p1: .......................................
+p1: Brooklyn IPA 6€ 9€
+p1: ....................................... .........
+p1: London dry Gordon’s gin, Fiorente - Elderfl ower
+p1: Tequila Jose Cuervo Silver, rhum blanc Trois Rivières,
+p1: liqueur, cucumber fl avoured syrup, Grimbergen
+p1: vodka Smirnoff N°21 Red, gin Gordon’s London Dry,
+p1: lemon juice, Perrier® and cucumber
+p1: liqueur de triple sec, jus de citron jaune d’Abbaye blonde 6€ 9€
+p1: ............................. .........
+p1: et Coca-Cola Original
+p1: Guinness Stout 6,5€ 9,5€
+p1: Western Crépusculaire 8 cl 12,5€ ................................. .....
+p1: ....................
+p1: Jose Cuervo Silver tequila, Trois Rivières white rum,
+p1: Old Cowboy’s
+p1: Smirnoff N°21 Red vodka, Gordon’s London Dry gin, 1664® Premium Pichet 1,5 l 20€
+p1: ......................
+p1: triple sec liqueur, lemon juice
+p1: Bulleit Bourbon Frontier Whiskey,
+p1: 1664® Premium Girafe 3,5 l 45€
+p1: Dolin Vermouth Rouge, bitters à la cerise noire, and Coca-Cola Original ......................
+p1: vanille, cannelle et orange
+p1: Bulleit Bourbon, Dolin - Vermouth de Chambéry Mojito 18 cl 10€
+p1: ..................................................................... 1664® 50 cl
+p1: Premium
+p1: Rouge, black cherry bitters, vanilla syrup,
+p1: Rhum blanc Trois Rivières, Angostura aromatic bitters, avec chips Lay’s® Gourmet 40 g ...10€
+p1: cinnamon and orange
+p1: feuilles de menthe fraîche, sirop de sucre de canne,
+p1: 50 cl
+p1: morceau de citron vert et Perrier® Guinness Stout
+p1: Rodéo Gourmand 16 cl 12,5€
+p1: .............................. avec chips Lay’s® Gourmet 40 g ...11,5€
+p1: Trois Rivières white rum, Angostura aromatic bitters,
+p1: Cowboy’s Dessert
+p1: fresh mint, cane syrup, lime and Perrier®
+p1: Brooklyn IPA 50 cl
+p1: Bailey’s The Original Irish Cream, liqueur
+p1: avec chips Lay’s® Gourmet 40 g 11,5€
+p1: ..
+p1: Maraschino Luxardo, jus de pomme, sirop de vanille Espresso Martini 8 cl 10€
+p1: ..............................................
+p1: et brisures de biscuit cacaoté fourré goût vanille
+p1: Grimbergen dd’’AAbbbbaayyee bblloonnddee 50 cl
+p1: Vodka Smirnoff N°21 Red, liqueur de café - Fair,
+p1: Bailey’s The Original Irish Cream, maraschino
+p1: espresso Lavazza, sirop de sucre de canne avec chips Lay’s® Gourmet 40 g 11,5€
+p1: ..
+p1: luxardo liqueur, apple juice, vanilla syrup and
+p1: Smirnoff N°21 Red vodka, Fair - coffee liqueur,
+p1: cocoa biscuit fi lled with vanilla fl avour crumble
+p1: Lavazza espresso and cane sugar syrup
+p1: Raspberry Can-Can 20 cl 12,5€
+p1: .........................
+p1: Cuba Libre 18 cl 10€
+p1: ..........................................................
+p1: Vodka Absolut arôme framboise,
+p1: 33 cl
+p1: BOUTEILLE
+p1: nectar de cranberry1, boisson au citron vert1, Rhum blanc Trois Rivières, Coca-Cola Original
+p1: sirop d’orgeat et Sprite et citron vert frais
+p1: Heineken 6,5€
+p1: ................................................................
+p1: Absolut Raspberry fl avoured vodka, Trois Rivières white rum, Coca-Cola Original,
+p1: Grimbergen d’Abbaye blanche 7€
+p1: .............
+p1: cranberry nectar1, lime drink1, fresh lime
+p1: orgeat syrup and Sprite
+p1: Gallia Nouveau Western
+p1: Caïpirinha 7 cl 10€
+p1: .............................................................. West coast IPA 7€
+p1: ....................................................
+p1: Molly Brown 20 cl 12,5€
+p1: ..........................................
+p1: Cachaça Magnífi ca de Faria - Tradicional Ipê,
+p1: Bud 7,5€
+p1: .............................................................................
+p1: Bourbon Buffalo Trace, liqueur Amaretto
+p1: morceaux de citron vert frais et sucre roux
+p1: Disaronno, nectar de cranberry1 et sirop de cerise Desperados 7,5€
+p1: Magnífi ca de Faria - Tradicional Ipê cachaça, . .........................................................
+p1: Buffalo Trace Bourbon, Amaretto Disaronno
+p1: fresh lime and brown sugar
+p1: Corona Extra 7,5€
+p1: . ......................................................
+p1: liqueur, cranberry nectar1 and cherry syrup
+p1: 14 cl
+p1: Sierra Sunset 12,5€ 27,5 cl
+p1: ......................................... CIDRE
+p1: Vodka Smirnoff N°21 Red, crème de pêches de
+p1: La Mordue Original 7€
+p1: ...........................................
+p1: vigne, nectar de cranberry1 et coulis de fraises
+p1: Flavoured cider
+p1: Cidre aromatisé /
+p1: Smirnoff Red N°21 vodka, peach liqueur, Vins
+p1: cranberry nectar1 and strawberry coulis
+p1: VINS BLANCS 15 cl 75 cl
+p1: Cocktails sans alcool
+p1: AOC Sainte-Croix-du-Mont - Château des Arroucats - vin liquoreux .................. 6,5€ ....... 30€
+p1: IGP Pays d’Oc - Naturalys - Gérard Bertrand - Chardonnay - Bio ..............................6,5€ ....... 30€
+p1: Swing Canaille 20 cl 9,5€
+p1: .....................................
+p1: Red Canyon Cooler
+p1: IGP Val de Loire - Donatien Bahuaud - Sauvignon ....................................................7€ .......... 30€
+p1: Jus de pomme trouble, sirop saveur basilic, nectar
+p1: AOC Bourgogne - La Chablisienne - Chardonnay ......................................................8,5€ ....... 38€
+p1: de cranberry1, purée de grenade et groseille
+p1: Cuvée Disneyland® Paris - AOP La Clape ...................................................................8,5€ ....... 38€
+p1: Cloudy apple juice, basil-fl avoured syrup,
+p1: cranberry nectar1, pomegranate purée, Château L’Hospitalet - Bio - Demeter
+p1: and redcurrant
+p1: VINS ROUGES
+p1: Down The Road 10 cl 9,5€
+p1: .................................
+p1: IGP Pays d’Oc - Naturalys - Gérard Bertrand - Merlot - Bio ......................................6,5€. ...... 30€
+p1: Purée d’ananas, jus de pomme1, sirops d’orgeat
+p1: et saveur hibiscus, infusion de camomille et myrtilles
+p1: AOC Côtes du Rhône - Esprit - Brotte .......................................................................6,5€ ....... 30€
+p1: Pineapple purée, apple juice1, orgeat and hibiscus
+p1: Cuvée Disneyland® Paris - AOP La Clape ...................................................................8,5€ ....... 38€
+p1: fl avoured syrups, chamomile herbal tea
+p1: and blueberries Château L’Hospitalet - Bio - Demeter
+p1: Twilight Breeze 12 cl 9,5€
+p1: ...................................
+p1: VINS ROSÉS
+p1: Nectar de poire, jus de pomme trouble,
+p1: IGP Pays d’Oc - Gris Blanc ..........................................................................................6,5€ ....... 30€
+p1: purée d’ananas et sirop saveur caramel 62-21
+p1: Pear nectar, cloudy apple juice,
+p1: AOP Côtes de Provence - Minuty - Prestige rosé ......................................................7,5€ ........ 33€
+p1: pineapple purée and caramel fl avour syrup yensiD©
+p1: 1 - jus à base de concentré de fruit / made from concentrated fruit juice
+p1: Prix nets / Tax included
+p1: JJ00225511__BBIILLLLYY BBOOBB''SS BBaarr__552200xx772200mmmm -- 1122--2266..iinndddd 11 0088//1122//22002266 1188::2200
+p2: Champagnes & Whiskies
+p2: Boissons fraîches
+p2: 20 cl 33 cl
+p2: Eff ervescent
+p2: Perrier®
+p2: 3,8€
+p2: Dégustation de 4 whiskies (4 x 2 cl) 16€ .....................................................................
+p2: .......
+p2: 15 cl 75 cl
+p2: Coca-Cola 5€
+p2: Elijah Craigh Small Batch, High West Bourbon, Original ............................................
+p2: Edition Spéciale Disneyland® Paris
+p2: Bulleit Bourbon Frontier Whiskey, Buffalo Trace
+p2: Coca-Cola Zéro Sucres 5€
+p2: Pierre Mignon Grande Réserve .....................................
+p2: Straight Bourbon
+p2: brut 77€
+p2: ............................................................................
+p2: Fanta Orange Sans Sucres 5€
+p2: .............................
+p2: Moët & Chandon
+p2: AMÉRICAINS 4 cl
+p2: Sprite 5€
+p2: Sans Sucres ................................................
+p2: Impérial - Brut 87€
+p2: .....................................................
+p2: Buffalo Trace Straight Bourbon 6,5€
+p2: .............
+p2: ITALIE FuzeTea Saveur Pêche 5€
+p2: ...................................
+p2: Bulleit Bourbon Frontier whiskey 7,5€
+p2: .........
+p2: Italie : DOC Prosecco Sélection de Tonics 4€
+p2: ...........................
+p2: Extra Dry 6,5€ 30€ Bulleit Rye Frontier whiskey 8,5€ Tonic Water Original bio, Tonic saveur
+p2: ................................................ ..... .....................
+p2: Méditerranéen, Tonic saveur Fleur de sureau,
+p2: Elijah Craigh Small Batch 8,5€
+p2: Apéritifs ............................
+p2: Tonic Water Concombre bio,
+p2: 6 cl
+p2: Soda Craft Pamplemousse bio
+p2: Jack Daniel’s Old No. 7 9€
+p2: ..............................
+p2: Organic Original Tonic Water,
+p2: Aperol 6,5€
+p2: .......................................................................
+p2: High West Bourbon 9,5€
+p2: ...................................... Mediterranean-fl avored Tonic,
+p2: 4 cl
+p2: Ricard - Pastis de Marseille 6,5€
+p2: ................ Elderfl ower-fl avored Tonic, Organic Cucumber
+p2: Dolin - Vermouth Tonic Water, Organic Grapefruit Craft Soda
+p2: ÉCOSSAIS 4 cl
+p2: de Chambéry Blanc 6,5€
+p2: .........................................
+p2: Ginger Beer Spicy (épicé)
+p2: Scotch Blended
+p2: Dolin - Vermouth
+p2: Organic
+p2: Bio / 5€
+p2: Monkey Shoulder 8,5€ .........................................
+p2: de Chambéry Rouge 6,5€ .............................................
+p2: ......................................
+p2: Ginger Ale Delicate
+p2: Johnnie Walker Red Label 9,5€
+p2: .........................
+p2: Organic
+p2: Spiritueux Bio / 5€
+p2: .........................................
+p2: Scotch Malts
+p2: 25 cl 50 cl
+p2: GRANITÉ
+p2: 4 cl
+p2: GINS Glenfi ddich 12 Triple Oak Twelve 8,5€
+p2: .......
+p2: (disponible selon la saison)
+p2: Gordon’s London dry 8,5€
+p2: ....................................
+p2: Parfum pomme ou fraise 3,5€ 6€
+p2: .............. ....
+p2: IRLANDAIS 4 cl
+p2: Citadelle 9€
+p2: ................................................................. Apple or strawberry fl avour
+p2: Bushmills The Original Irish Cream 8,5€
+p2: .....
+p2: Tanqueray N°Ten 9,5€
+p2: .............................................
+p2: 25 cl
+p2: JUS DE FRUITS & NECTAR
+p2: Nectar au choix / Choice of nectar
+p2: 3,8€
+p2: Digestifs & Liqueurs .......
+p2: VODKAS 4 cl
+p2: (disponible selon la saison)
+p2: Smirnoff N°21 Red 6,5€
+p2: ..........................................
+p2: Jus d’orange ou pomme / Apple 4,3€
+p2: ...........
+p2: Absolut arôme framboise 7€
+p2: .............................
+p2: EAUX-DE-VIE 4 cl
+p2: EAUX MINÉRALES 50 cl
+p2: Belvedere Organic - Bio 7,5€
+p2: ..............................
+p2: Amaretto Disaronno 7,5€
+p2: ......................................
+p2: Vittel®
+p2: 3,8€
+p2: .........................................................................
+p2: Malibu 7,5€
+p2: ......................................................................
+p2: S.Pellegrino® 4€
+p2: .........................................................
+p2: RHUMS - CACHAÇA 4 cl
+p2: Get 27 7,5€
+p2: ......................................................................
+p2: AOC Martinique - Saint James Boissons chaudes
+p2: Impérial - Rhum blanc agricole 6,5€ Bailey’s The Original Irish whiskey 7,5€
+p2: ............... .......
+p2: Decaffeinated
+p2: Trois Rivières blanc 7,5€ Décaféiné / 3,3€
+p2: ......................................... .........................
+p2: COGNAC 4 cl
+p2: Espresso 100% Arabica 3,5€
+p2: Angostura 5 ans Superior Gold 8,5€ ...............................
+p2: ................
+p2: Courvoisier VSOP 7€
+p2: ............................................
+p2: Coffee
+p2: Magnífi ca de Faria - Tradicional Ipê 8,5€ Café 100% Arabica / 3,8€
+p2: ....... ....................
+p2: Double espresso 100% Arabica 4€
+p2: ............
+p2: TEQUILA 4 cl Boissons sans alcool
+p2: Café au lait / Coffee with milk 4,2€
+p2: .................
+p2: Jose Cuervo Silver 7,5€
+p2: ..........................................
+p2: Cappuccino 4,2€
+p2: Madre Desde Siempre - Espadin 8,5€ ..........................................................
+p2: ..........
+p2: BIÈRE SANS ALCOOL 33 cl
+p2: Café Viennois / Vienna coffee 4,2€
+p2: .................
+p2: 1664® 0,0% 6€
+p2: ...........................................................
+p2: Hot chocolate
+p2: Chocolat chaud / 4,4€
+p2: ............
+p2: Chocolat Viennois 4,8€
+p2: ............................................
+p2: Vienna hot chocolate
+p2: 62-21
+p2: 20 cl
+p2: Lait demi-écrémé 3,5€
+p2: ..................................
+p2: Semi-skimmed milk yensiD©
+p2: Thé, Infusion / Tea, herbal tea 3,8€
+p2: .................
+p2: Prix nets / Tax included
+p2: JJ00225511__BBIILLLLYY BBOOBB''SS BBaarr__552200xx772200mmmm -- 1122--2266..iinndddd 22 0088//1122//22002266 1188::2200
